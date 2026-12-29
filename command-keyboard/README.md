@@ -91,6 +91,7 @@ No wiring or footprint fault that blocks the board was found on paper.
 | 14 | The Bluetooth identity uses the vendor number of Espressif, 0x303A | Note | Use your own before any sale |
 | 15 | The script that made the panel is not published. After a board change, the panel must be made again by hand | Gap | [How to change the board](docs/board.md#change-the-board) |
 | 16 | The listed steel bar is 5/8 inch (15.875 mm). The base was drawn for 16 mm | Small risk | Calculated: the ribs still touch it. Hold the bar with adhesive too |
+| 17 | The board labels use the font Avenir Next, which comes with macOS. On Linux or Windows KiCad draws another font, and one label can break the line width rule | Note | The published Gerbers are right. On another system, choose the KiCad font for the labels before you export |
 
 ## Open choices
 

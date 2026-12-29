@@ -37,6 +37,8 @@ jobs:
         run: |
           docker run --rm --user root -v "$PWD:/repo:ro" kicad/kicad:10.0.8 sh -ec '
             cp -r /repo /tmp/r && cd /tmp/r
+            # The labels use a macOS font. Use the KiCad font here, so that a substitute does not fail the text rule.
+            sed -i "s/(face \"Avenir Next\")//" command-keyboard/pcb/clavier.kicad_pcb command-keyboard/factory/panneau.kicad_pcb
             for p in command-keyboard/pcb/clavier keyboard-78/pcb/fondation78; do
               kicad-cli sch erc --severity-error --exit-code-violations -o /tmp/erc.rpt $p.kicad_sch || { cat /tmp/erc.rpt; exit 1; }
               kicad-cli pcb drc --schematic-parity --severity-error --exit-code-violations -o /tmp/drc.rpt $p.kicad_pcb || { cat /tmp/drc.rpt; exit 1; }
@@ -51,9 +53,18 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: arduino/setup-arduino-cli@v2
-      - run: |
-          arduino-cli core update-index
-          arduino-cli core install esp32:esp32@3.3.11
+      - uses: actions/cache@v6
+        with:
+          path: ~/.arduino15
+          key: arduino-esp32-3.3.11
+      - name: Install the ESP32 core, with retries
+        run: |
+          arduino-cli config set network.connection_timeout 600s
+          for i in 1 2 3 4; do
+            arduino-cli core update-index && arduino-cli core install esp32:esp32@3.3.11 && exit 0
+            sleep 15
+          done
+          exit 1
       - run: >-
           arduino-cli compile
           --fqbn esp32:esp32:esp32s3:USBMode=hwcdc,CDCOnBoot=cdc,FlashSize=8M,PartitionScheme=default_8MB,PSRAM=disabled

@@ -8,7 +8,7 @@
 
 **The knob:** `knob.3mf` is already head down. `knob.stl` is head up, so turn it over before you print it.
 
-The files already lie in the right direction. Do not rotate them.
+All other files already lie in the right direction. Do not rotate them.
 
 ## Files
 
