@@ -1,0 +1,12 @@
+file_format: "1"
+id: fondation78
+name: Fondation 78
+type: board
+arch: arm
+features:
+  - keys
+  - encoder
+  - studio
+outputs:
+  - usb
+  - ble

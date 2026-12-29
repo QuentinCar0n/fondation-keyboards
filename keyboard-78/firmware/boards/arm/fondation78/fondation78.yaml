@@ -1,0 +1,10 @@
+identifier: fondation78
+name: Fondation 78
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+supported:
+  - adc
+  - usb_device
+  - ble

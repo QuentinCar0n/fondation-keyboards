@@ -1,0 +1,65 @@
+/*
+ * Fondation 78: nRF52840 module, 78 keys, magnet dial. DRAFT, no board was built.
+ * Pins, matrix and layout come from generated files: see ../../../gen.py
+ *
+ * SPDX-License-Identifier: MIT
+ */
+
+/dts-v1/;
+#include <nordic/nrf52840_qiaa.dtsi>
+#include <dt-bindings/zmk/matrix_transform.h>
+#include <physical_layouts.dtsi>
+
+#include "fondation78-pins.dtsi"
+#include "fondation78-layout.dtsi"
+
+/ {
+    model = "Fondation 78";
+    compatible = "fondation,fondation78";
+
+    chosen {
+        zephyr,sram = &sram0;
+        zephyr,flash = &flash0;
+        zephyr,code-partition = &code_partition;
+        zmk,battery = &vbatt;
+        zmk,physical-layout = &layout0;
+    };
+
+    sensors: sensors {
+        compatible = "zmk,keymap-sensors";
+        sensors = <&dial>;
+        triggers-per-rotation = <24>;
+    };
+};
+
+&adc { status = "okay"; };
+&gpiote { status = "okay"; };
+&gpio0 { status = "okay"; };
+&gpio1 { status = "okay"; };
+
+zephyr_udc0: &usbd { status = "okay"; };
+
+/*
+ * Flash map of the Adafruit nRF52 UF2 bootloader with SoftDevice S140 v6:
+ * it owns the first 0x26000 bytes and everything from 0xf4000.
+ */
+&flash0 {
+    partitions {
+        compatible = "fixed-partitions";
+        #address-cells = <1>;
+        #size-cells = <1>;
+
+        sd_partition: partition@0 {
+            reg = <0x00000000 0x00026000>;
+        };
+        code_partition: partition@26000 {
+            reg = <0x00026000 0x000c6000>;
+        };
+        storage_partition: partition@ec000 {
+            reg = <0x000ec000 0x00008000>;
+        };
+        boot_partition: partition@f4000 {
+            reg = <0x000f4000 0x0000c000>;
+        };
+    };
+};

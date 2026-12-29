@@ -1,0 +1,5 @@
+# For the ZMK user config build workflow. Nothing was pushed.
+include:
+  - board: fondation78
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y

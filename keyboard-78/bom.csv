@@ -1,0 +1,35 @@
+id,group,item,part,quantity,price_usd_likely,source_1_status,source_1,source_2_status,source_2,checked
+PCB,core,"PCB 296 x 120 mm, 2 layers, 1.0 mm, blue, 5 pcs",own design,1,70,estimated,https://pcbtools.eu/pcb-price-comparison,seen,https://jlcpcb.com/help/article/in-what-cases-will-there-be-charged-extra,2026-12-28
+PCBA,core,"Assembly, one side, 2 boards (minimum)",JLCPCB Standard PCBA,1,87,seen,https://jlcpcb.com/help/article/pcb-assembly-price,seen,https://jlcpcb.com/solutions/pcb-prototype-assembly,2026-12-28
+SW,core,"Low profile switch, consigned",Kailh CPG1316S01D02 (PG1316S),86,127.5,seen,https://modulo.industries/product/pg1316s-switch/,search extract,https://holykeebs.com/collections/pg1316,2026-12-28
+MOD,core,nRF52840 module,Raytac MDBT50Q-1MV2,1,28.8,seen,https://www.tindie.com/products/bluetooth-wifi-module-store/nrf52840-bt54-antenna-module-raytac-mdbt50q/,seen,https://www.sparkfun.com/nordic-nrf52840-ble-module-mdbt50q-1mv2.html,2026-12-28
+ENC,core,Magnetic angle sensor SOIC-8,AS5600-ASOM (C79815),1,8.27,seen,https://www.lcsc.com/product-image/C79815.html,search extract,https://www.findchips.com/search/AS5600-ASOT,2026-12-28
+D,core,Switching diode SOD-523,1N4148WT-7 (C83482),78,11.92,seen,https://www.lcsc.com/product-image/C83482.html,not found,https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148WT-7/583687,2026-12-28
+USB,core,USB-C receptacle 16 pin,TYPE-C-31-M-12 (C165948),1,0.87,seen,https://www.lcsc.com/product-image/C165948.html,not found,,2026-12-28
+ESD,core,USB ESD protection,USBLC6-2SC6 (C7519),1,0.84,seen,https://www.lcsc.com/product-image/C7519.html,not found,,2026-12-28
+CHG,core,LiPo charger,MCP73831T-2ACI/OT (C424093),1,2.31,seen,https://www.lcsc.com/product-image/C424093.html,search extract,https://www.microchip.com/en-us/product/mcp73831,2026-12-28
+FUSE,core,"Resettable fuse 0805, 500 mA","0805L050WR (C207022), board says 0805L050YR",1,0.71,seen,https://www.lcsc.com/product-image/C207022.html,not found,,2026-12-28
+RST,core,Reset button,Omron B3U-1000P (C231329),1,0.81,seen,https://www.lcsc.com/product-image/C231329.html,not found,,2026-12-28
+JST,core,Battery connector 0.8 mm,JST SM02B-SURS-TF (C566239),1,1.48,seen,https://www.lcsc.com/product-image/C566239.html,search extract,https://nz.element14.com/jst-japan-solderless-terminals/sm02b-surs-tf-lf-sn/conn-header-2pos-1row-0-8mm/dp/9491953,2026-12-28
+LEAD,core,Matching battery lead,JST 02SUR,1,3,search extract,https://uk.rs-online.com/web/p/wire-to-board-cables/1774567,not found,,2026-12-28
+SLIDE,core,Power slide switch,C&K PCM12SMTR (C221841),1,3.83,seen,https://www.lcsc.com/product-image/C221841.html,search extract,https://www.digikey.ca/en/products/detail/c-k/PCM12SMTR/1640112,2026-12-28
+PMOS,core,"P-MOSFET, dial supply",AO3401A (C15127),1,0.4,seen,https://www.lcsc.com/product-image/C15127.html,not found,,2026-12-28
+SMALL,core,"Resistors 0402, capacitors, charge LED","UNI-ROYAL, Samsung, Everlight (see pcb/design.py)",1,3,estimated,https://www.lcsc.com/product-image/C19666.html,not found,,2026-12-28
+BAT,core,"LiPo 5 x 15 x 35 mm, 240 to 250 mAh, protected",501535 + PCM,1,10.59,seen,https://www.aliexpress.com/w/wholesale-battery-501535.html,search extract,https://www.ebay.com/itm/114576653375,2026-12-28
+MAG,core,"Magnet 6 x 2.5 mm, diametric N35",Radial Magnets 9042,1,1.6,seen,https://radialmagnet.com/?p=153,search extract,https://www.digikey.com/en/products/detail/radial-magnets-inc/9042/5640338,2026-12-28
+WIRE,core,"Spring steel wire 0.032 in (0.81 mm) x 36 in, 4 pcs",K&S 501,1,3.79,seen,https://store.abovegroundartsupplies.com/products/k-s-music-wire-36x-032-4pk%7C501KS.html,search extract,https://www.zoro.com/ks-032x36-steel-music-wire-4-count-501/i/G321881187/,2026-12-28
+STAPLE,core,Tinned copper wire 24 AWG (0.51 mm),"8022 type, 100 ft",1,10,search extract,https://www.jameco.com/z/2098478.html,seen,https://www.remingtonindustries.com/uninsulated-wire/tinned-copper-wire/tinned-copper-wire-buss-wire-24-awg-silver-7-spool-sizes/,2026-12-28
+CASE,core,"Tray, frame, strip cover and knob, MJF PA12 black",print/case files,1,27.8,estimated,https://3dprintpick.com/sls-3d-printing-service,seen,https://jlc3dp.com/blog/drastic-material-price-cuts-and-adjusted-post-processing-service-fees,2026-12-28
+CAPS,core,"78 keycaps, printed",caps/out DRAFT files,78,25,estimated,https://3dprintpick.com/resin-3d-printing-service,estimated,https://3dprintpick.com/sls-3d-printing-service,2026-12-28
+LEG,core,"White legends, waterslide decal sheet",ALPS white,1,66.99,seen,https://kadee.com/alps-custom-waterslide-decal-printing,search extract,https://trainsupply.com/products/fusion-scale-graphics-custom-waterslide-decal-printing-a4-full-sheet,2026-12-28
+SCREW,core,M2 x 4 flat head screws,"Home Depot 9120590, 10-pack",10,9.18,search extract,https://www.homedepot.com/b/Hardware-Fasteners-Screws-Machine-Screws/M2/Flat-Head/N-5yc1vZc27iZ1z0sfzlZ1z18t94,search extract,https://www.ebay.com/itm/116291465994,2026-12-28
+INS,core,"M2 heat-set inserts, short, 100 pcs",Prusa / CNC Kitchen,10,11.99,seen,https://www.prusa3d.com/product/heat-set-inserts-m2-short-100-pcs/,seen,https://www.3djake.com/cnc-kitchen/threaded-inserts-m2-standard,2026-12-28
+FEET,core,Adhesive feet 7.9 x 2.2 mm,3M SJ5302,9,1.2,seen,https://www.digikey.com/en/product-highlight/3/3m/bumpon-protective-products,seen,https://www.sparkfun.com/silicone-bumpers-5x11mm-4-pack.html,2026-12-28
+PROBE,tool,SWD probe to load the bootloader once,Raspberry Pi Debug Probe,1,12,seen,https://www.adafruit.com/product/5699,search extract,https://www.sparkfun.com/raspberry-pi-debug-probe.html,2026-12-28
+CNC,opt_cnc,"Tray and frame, aluminium 6061, bead blast, black anodised",own design,1,220,estimated,https://note.com/copkbd/n/n7063aaa7e778?hl=en,estimated,https://green-keys.info/en/talk-about-ordering-aluminum-keyboard-parts-from-jlcpcb/,2026-12-28
+RESIN,opt_resin,"Tray, frame, strip cover and knob, SLA resin",print/case files,1,12.2,estimated,https://3dprintpick.com/resin-3d-printing-service,estimated,https://jlc3dp.com/news/white-9600-resin-price-update-december2026,2026-12-28
+T_PCB,test,"Test PCB about 130 x 25 mm, 1.0 mm, 5 pcs",own design,1,14,estimated,https://pcbtools.eu/pcb-price-comparison,not found,,2026-12-28
+T_SW,test,Switches,Kailh PG1316S,3,4.5,seen,https://modulo.industries/product/pg1316s-switch/,search extract,https://holykeebs.com/collections/pg1316,2026-12-28
+T_WIRE,test,"Spring steel wire, 4 pcs",K&S 501,1,3.79,seen,https://store.abovegroundartsupplies.com/products/k-s-music-wire-36x-032-4pk%7C501KS.html,search extract,https://www.zoro.com/ks-032x36-steel-music-wire-4-count-501/i/G321881187/,2026-12-28
+T_STAPLE,test,Tinned copper wire,24 AWG,1,10,search extract,https://www.jameco.com/z/2098478.html,seen,https://www.remingtonindustries.com/uninsulated-wire/tinned-copper-wire/tinned-copper-wire-buss-wire-24-awg-silver-7-spool-sizes/,2026-12-28
+T_CAP,test,"Spacebar and support, 2 copies",own design,1,4,estimated,https://3dprintpick.com/resin-3d-printing-service,not found,,2026-12-28

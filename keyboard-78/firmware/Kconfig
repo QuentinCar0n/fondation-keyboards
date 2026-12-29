@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: MIT
+config FONDATION_DIAL_AS5600
+    bool "AS5600 magnet dial"
+    default y
+    depends on DT_HAS_FONDATION_DIAL_AS5600_ENABLED
+    select I2C
+    select SENSOR
+
+config FONDATION_BATTERY_TYPE
+    bool "Key that types the battery level"
+    default y
+    depends on DT_HAS_FONDATION_BEHAVIOR_BATTERY_TYPE_ENABLED
+    depends on ZMK_BATTERY_REPORTING

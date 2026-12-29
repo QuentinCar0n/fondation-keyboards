@@ -1,0 +1,39 @@
+# SPDX-License-Identifier: MIT
+description: Magnet knob over an AS5600 angle sensor, reported as an encoder
+
+compatible: "fondation,dial-as5600"
+
+include: i2c-device.yaml
+
+properties:
+  power-gpios:
+    type: phandle-array
+    description: |
+      Switch that feeds the sensor. When absent, the sensor stays powered and
+      its own LPM3 mode is used between turns.
+  power-up-ms:
+    type: int
+    default: 12
+    description: Wait after power on. The AS5600 datasheet gives 10 ms maximum.
+  steps-per-turn:
+    type: int
+    default: 24
+    description: Must divide 360 and match triggers-per-rotation in the keymap.
+  invert:
+    type: boolean
+    description: Swap the direction (depends on magnet and sensor side).
+  active-poll-ms:
+    type: int
+    default: 8
+  watch-poll-ms:
+    type: int
+    default: 150
+    description: Between samples when the keyboard is in use but the dial is still.
+  rest-poll-ms:
+    type: int
+    default: 500
+    description: Between samples when nothing was touched for the ZMK idle time.
+  hold-active-ms:
+    type: int
+    default: 1500
+    description: Time at the fast rate after the last movement.

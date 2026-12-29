@@ -1,0 +1,9 @@
+* text=auto
+*.kicad_* text eol=lf
+*.stl binary
+*.glb binary
+*.3mf binary
+*.webp binary
+*.step text eol=lf -diff
+*.gbr -text
+*.drl -text

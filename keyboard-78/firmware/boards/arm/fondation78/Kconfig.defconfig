@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: MIT
+if BOARD_FONDATION78
+
+config BOARD
+    default "fondation78"
+
+config ZMK_KEYBOARD_NAME
+    default "Fondation 78"
+
+config USB_NRFX
+    default y
+    depends on USB_DEVICE_STACK
+
+config BT_CTLR
+    default BT
+
+endif

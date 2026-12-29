@@ -1,0 +1,835 @@
+{
+ "status": "DRAFT, not built, not tested",
+ "version": 1,
+ "module": {
+  "mpn": "MDBT50Q-1MV2",
+  "maker": "Raytac",
+  "soc": "nRF52840-QIAA",
+  "datasheet": "pcb/sources/mdbt50q.pdf"
+ },
+ "matrix": {
+  "diode_direction": "col2row",
+  "explanation": "COL -> switch -> diode anode, diode cathode -> ROW. Drive columns high, read rows with pull-down. One diode per key.",
+  "rows": [
+   {
+    "pad": "37",
+    "nrf": "P0.13",
+    "zephyr": "&gpio0 13"
+   },
+   {
+    "pad": "38",
+    "nrf": "P0.16",
+    "zephyr": "&gpio0 16"
+   },
+   {
+    "pad": "39",
+    "nrf": "P0.15",
+    "zephyr": "&gpio0 15"
+   },
+   {
+    "pad": "41",
+    "nrf": "P0.17",
+    "zephyr": "&gpio0 17"
+   },
+   {
+    "pad": "42",
+    "nrf": "P0.19",
+    "zephyr": "&gpio0 19"
+   },
+   {
+    "pad": "43",
+    "nrf": "P0.21",
+    "zephyr": "&gpio0 21"
+   }
+  ],
+  "cols": [
+   {
+    "pad": "16",
+    "nrf": "P0.27",
+    "zephyr": "&gpio0 27"
+   },
+   {
+    "pad": "17",
+    "nrf": "P0.00",
+    "zephyr": "&gpio0 0"
+   },
+   {
+    "pad": "18",
+    "nrf": "P0.01",
+    "zephyr": "&gpio0 1"
+   },
+   {
+    "pad": "19",
+    "nrf": "P0.26",
+    "zephyr": "&gpio0 26"
+   },
+   {
+    "pad": "20",
+    "nrf": "P0.04",
+    "zephyr": "&gpio0 4"
+   },
+   {
+    "pad": "21",
+    "nrf": "P0.05",
+    "zephyr": "&gpio0 5"
+   },
+   {
+    "pad": "22",
+    "nrf": "P0.06",
+    "zephyr": "&gpio0 6"
+   },
+   {
+    "pad": "23",
+    "nrf": "P0.07",
+    "zephyr": "&gpio0 7"
+   },
+   {
+    "pad": "24",
+    "nrf": "P0.08",
+    "zephyr": "&gpio0 8"
+   },
+   {
+    "pad": "25",
+    "nrf": "P1.08",
+    "zephyr": "&gpio1 8"
+   },
+   {
+    "pad": "26",
+    "nrf": "P1.09",
+    "zephyr": "&gpio1 9"
+   },
+   {
+    "pad": "27",
+    "nrf": "P0.11",
+    "zephyr": "&gpio0 11"
+   },
+   {
+    "pad": "29",
+    "nrf": "P0.12",
+    "zephyr": "&gpio0 12"
+   },
+   {
+    "pad": "36",
+    "nrf": "P0.14",
+    "zephyr": "&gpio0 14"
+   }
+  ]
+ },
+ "keys": [
+  {
+   "id": "K1",
+   "name": "Esc",
+   "row": 0,
+   "col": 0,
+   "switch": "SK1",
+   "diode": "D1"
+  },
+  {
+   "id": "K2",
+   "name": "F1",
+   "row": 0,
+   "col": 1,
+   "switch": "SK2",
+   "diode": "D2"
+  },
+  {
+   "id": "K3",
+   "name": "F2",
+   "row": 0,
+   "col": 2,
+   "switch": "SK3",
+   "diode": "D3"
+  },
+  {
+   "id": "K4",
+   "name": "F3",
+   "row": 0,
+   "col": 3,
+   "switch": "SK4",
+   "diode": "D4"
+  },
+  {
+   "id": "K5",
+   "name": "F4",
+   "row": 0,
+   "col": 4,
+   "switch": "SK5",
+   "diode": "D5"
+  },
+  {
+   "id": "K6",
+   "name": "F5",
+   "row": 0,
+   "col": 5,
+   "switch": "SK6",
+   "diode": "D6"
+  },
+  {
+   "id": "K7",
+   "name": "F6",
+   "row": 0,
+   "col": 6,
+   "switch": "SK7",
+   "diode": "D7"
+  },
+  {
+   "id": "K8",
+   "name": "F7",
+   "row": 0,
+   "col": 7,
+   "switch": "SK8",
+   "diode": "D8"
+  },
+  {
+   "id": "K9",
+   "name": "F8",
+   "row": 0,
+   "col": 8,
+   "switch": "SK9",
+   "diode": "D9"
+  },
+  {
+   "id": "K10",
+   "name": "F9",
+   "row": 0,
+   "col": 9,
+   "switch": "SK10",
+   "diode": "D10"
+  },
+  {
+   "id": "K11",
+   "name": "F10",
+   "row": 0,
+   "col": 10,
+   "switch": "SK11",
+   "diode": "D11"
+  },
+  {
+   "id": "K12",
+   "name": "F11",
+   "row": 0,
+   "col": 11,
+   "switch": "SK12",
+   "diode": "D12"
+  },
+  {
+   "id": "K13",
+   "name": "F12",
+   "row": 0,
+   "col": 12,
+   "switch": "SK13",
+   "diode": "D13"
+  },
+  {
+   "id": "K14",
+   "name": "`",
+   "row": 1,
+   "col": 0,
+   "switch": "SK14",
+   "diode": "D14"
+  },
+  {
+   "id": "K15",
+   "name": "1",
+   "row": 1,
+   "col": 1,
+   "switch": "SK15",
+   "diode": "D15"
+  },
+  {
+   "id": "K16",
+   "name": "2",
+   "row": 1,
+   "col": 2,
+   "switch": "SK16",
+   "diode": "D16"
+  },
+  {
+   "id": "K17",
+   "name": "3",
+   "row": 1,
+   "col": 3,
+   "switch": "SK17",
+   "diode": "D17"
+  },
+  {
+   "id": "K18",
+   "name": "4",
+   "row": 1,
+   "col": 4,
+   "switch": "SK18",
+   "diode": "D18"
+  },
+  {
+   "id": "K19",
+   "name": "5",
+   "row": 1,
+   "col": 5,
+   "switch": "SK19",
+   "diode": "D19"
+  },
+  {
+   "id": "K20",
+   "name": "6",
+   "row": 1,
+   "col": 6,
+   "switch": "SK20",
+   "diode": "D20"
+  },
+  {
+   "id": "K21",
+   "name": "7",
+   "row": 1,
+   "col": 7,
+   "switch": "SK21",
+   "diode": "D21"
+  },
+  {
+   "id": "K22",
+   "name": "8",
+   "row": 1,
+   "col": 8,
+   "switch": "SK22",
+   "diode": "D22"
+  },
+  {
+   "id": "K23",
+   "name": "9",
+   "row": 1,
+   "col": 9,
+   "switch": "SK23",
+   "diode": "D23"
+  },
+  {
+   "id": "K24",
+   "name": "0",
+   "row": 1,
+   "col": 10,
+   "switch": "SK24",
+   "diode": "D24"
+  },
+  {
+   "id": "K25",
+   "name": "-",
+   "row": 1,
+   "col": 11,
+   "switch": "SK25",
+   "diode": "D25"
+  },
+  {
+   "id": "K26",
+   "name": "=",
+   "row": 1,
+   "col": 12,
+   "switch": "SK26",
+   "diode": "D26"
+  },
+  {
+   "id": "K27",
+   "name": "Delete",
+   "row": 1,
+   "col": 13,
+   "switch": "SK27",
+   "diode": "D27"
+  },
+  {
+   "id": "K28",
+   "name": "Tab",
+   "row": 2,
+   "col": 0,
+   "switch": "SK28",
+   "diode": "D28"
+  },
+  {
+   "id": "K29",
+   "name": "Q",
+   "row": 2,
+   "col": 1,
+   "switch": "SK29",
+   "diode": "D29"
+  },
+  {
+   "id": "K30",
+   "name": "W",
+   "row": 2,
+   "col": 2,
+   "switch": "SK30",
+   "diode": "D30"
+  },
+  {
+   "id": "K31",
+   "name": "E",
+   "row": 2,
+   "col": 3,
+   "switch": "SK31",
+   "diode": "D31"
+  },
+  {
+   "id": "K32",
+   "name": "R",
+   "row": 2,
+   "col": 4,
+   "switch": "SK32",
+   "diode": "D32"
+  },
+  {
+   "id": "K33",
+   "name": "T",
+   "row": 2,
+   "col": 5,
+   "switch": "SK33",
+   "diode": "D33"
+  },
+  {
+   "id": "K34",
+   "name": "Y",
+   "row": 2,
+   "col": 6,
+   "switch": "SK34",
+   "diode": "D34"
+  },
+  {
+   "id": "K35",
+   "name": "U",
+   "row": 2,
+   "col": 7,
+   "switch": "SK35",
+   "diode": "D35"
+  },
+  {
+   "id": "K36",
+   "name": "I",
+   "row": 2,
+   "col": 8,
+   "switch": "SK36",
+   "diode": "D36"
+  },
+  {
+   "id": "K37",
+   "name": "O",
+   "row": 2,
+   "col": 9,
+   "switch": "SK37",
+   "diode": "D37"
+  },
+  {
+   "id": "K38",
+   "name": "P",
+   "row": 2,
+   "col": 10,
+   "switch": "SK38",
+   "diode": "D38"
+  },
+  {
+   "id": "K39",
+   "name": "[",
+   "row": 2,
+   "col": 11,
+   "switch": "SK39",
+   "diode": "D39"
+  },
+  {
+   "id": "K40",
+   "name": "]",
+   "row": 2,
+   "col": 12,
+   "switch": "SK40",
+   "diode": "D40"
+  },
+  {
+   "id": "K41",
+   "name": "\\",
+   "row": 2,
+   "col": 13,
+   "switch": "SK41",
+   "diode": "D41"
+  },
+  {
+   "id": "K42",
+   "name": "Caps",
+   "row": 3,
+   "col": 0,
+   "switch": "SK42",
+   "diode": "D42"
+  },
+  {
+   "id": "K43",
+   "name": "A",
+   "row": 3,
+   "col": 1,
+   "switch": "SK43",
+   "diode": "D43"
+  },
+  {
+   "id": "K44",
+   "name": "S",
+   "row": 3,
+   "col": 2,
+   "switch": "SK44",
+   "diode": "D44"
+  },
+  {
+   "id": "K45",
+   "name": "D",
+   "row": 3,
+   "col": 3,
+   "switch": "SK45",
+   "diode": "D45"
+  },
+  {
+   "id": "K46",
+   "name": "F",
+   "row": 3,
+   "col": 4,
+   "switch": "SK46",
+   "diode": "D46"
+  },
+  {
+   "id": "K47",
+   "name": "G",
+   "row": 3,
+   "col": 5,
+   "switch": "SK47",
+   "diode": "D47"
+  },
+  {
+   "id": "K48",
+   "name": "H",
+   "row": 3,
+   "col": 6,
+   "switch": "SK48",
+   "diode": "D48"
+  },
+  {
+   "id": "K49",
+   "name": "J",
+   "row": 3,
+   "col": 7,
+   "switch": "SK49",
+   "diode": "D49"
+  },
+  {
+   "id": "K50",
+   "name": "K",
+   "row": 3,
+   "col": 8,
+   "switch": "SK50",
+   "diode": "D50"
+  },
+  {
+   "id": "K51",
+   "name": "L",
+   "row": 3,
+   "col": 9,
+   "switch": "SK51",
+   "diode": "D51"
+  },
+  {
+   "id": "K52",
+   "name": ";",
+   "row": 3,
+   "col": 10,
+   "switch": "SK52",
+   "diode": "D52"
+  },
+  {
+   "id": "K53",
+   "name": "'",
+   "row": 3,
+   "col": 11,
+   "switch": "SK53",
+   "diode": "D53"
+  },
+  {
+   "id": "K54",
+   "name": "Enter",
+   "row": 3,
+   "col": 12,
+   "switch": "SK54",
+   "diode": "D54"
+  },
+  {
+   "id": "K55",
+   "name": "LShift",
+   "row": 4,
+   "col": 0,
+   "switch": "SK55",
+   "diode": "D55"
+  },
+  {
+   "id": "K56",
+   "name": "Z",
+   "row": 4,
+   "col": 2,
+   "switch": "SK56",
+   "diode": "D56"
+  },
+  {
+   "id": "K57",
+   "name": "X",
+   "row": 4,
+   "col": 3,
+   "switch": "SK57",
+   "diode": "D57"
+  },
+  {
+   "id": "K58",
+   "name": "C",
+   "row": 4,
+   "col": 4,
+   "switch": "SK58",
+   "diode": "D58"
+  },
+  {
+   "id": "K59",
+   "name": "V",
+   "row": 4,
+   "col": 5,
+   "switch": "SK59",
+   "diode": "D59"
+  },
+  {
+   "id": "K60",
+   "name": "B",
+   "row": 4,
+   "col": 6,
+   "switch": "SK60",
+   "diode": "D60"
+  },
+  {
+   "id": "K61",
+   "name": "N",
+   "row": 4,
+   "col": 7,
+   "switch": "SK61",
+   "diode": "D61"
+  },
+  {
+   "id": "K62",
+   "name": "M",
+   "row": 4,
+   "col": 8,
+   "switch": "SK62",
+   "diode": "D62"
+  },
+  {
+   "id": "K63",
+   "name": ",",
+   "row": 4,
+   "col": 9,
+   "switch": "SK63",
+   "diode": "D63"
+  },
+  {
+   "id": "K64",
+   "name": ".",
+   "row": 4,
+   "col": 10,
+   "switch": "SK64",
+   "diode": "D64"
+  },
+  {
+   "id": "K65",
+   "name": "/",
+   "row": 4,
+   "col": 11,
+   "switch": "SK65",
+   "diode": "D65"
+  },
+  {
+   "id": "K66",
+   "name": "RShift",
+   "row": 4,
+   "col": 12,
+   "switch": "SK66",
+   "diode": "D66"
+  },
+  {
+   "id": "K67",
+   "name": "Up",
+   "row": 4,
+   "col": 13,
+   "switch": "SK67",
+   "diode": "D67"
+  },
+  {
+   "id": "K68",
+   "name": "Fn",
+   "row": 5,
+   "col": 0,
+   "switch": "SK68",
+   "diode": "D68"
+  },
+  {
+   "id": "K69",
+   "name": "LCtrl",
+   "row": 5,
+   "col": 1,
+   "switch": "SK69",
+   "diode": "D69"
+  },
+  {
+   "id": "K70",
+   "name": "LOpt",
+   "row": 5,
+   "col": 2,
+   "switch": "SK70",
+   "diode": "D70"
+  },
+  {
+   "id": "K71",
+   "name": "LCmd",
+   "row": 5,
+   "col": 3,
+   "switch": "SK71",
+   "diode": "D71"
+  },
+  {
+   "id": "K72",
+   "name": "Space",
+   "row": 5,
+   "col": 6,
+   "switch": "SK72",
+   "diode": "D72"
+  },
+  {
+   "id": "K73",
+   "name": "RCmd",
+   "row": 5,
+   "col": 9,
+   "switch": "SK73",
+   "diode": "D73"
+  },
+  {
+   "id": "K74",
+   "name": "ROpt",
+   "row": 5,
+   "col": 10,
+   "switch": "SK74",
+   "diode": "D74"
+  },
+  {
+   "id": "K75",
+   "name": "Left",
+   "row": 5,
+   "col": 11,
+   "switch": "SK75",
+   "diode": "D75"
+  },
+  {
+   "id": "K76",
+   "name": "Down",
+   "row": 5,
+   "col": 12,
+   "switch": "SK76",
+   "diode": "D76"
+  },
+  {
+   "id": "K77",
+   "name": "Right",
+   "row": 5,
+   "col": 13,
+   "switch": "SK77",
+   "diode": "D77"
+  },
+  {
+   "id": "K78",
+   "name": "Fondation",
+   "row": 0,
+   "col": 13,
+   "switch": "SK78",
+   "diode": "D78"
+  }
+ ],
+ "fallback_space": "SK79 (left) and SK80 (right) are in parallel with SK72 (same row, column, diode), not fitted",
+ "dial": {
+  "sensor": "AS5600-ASOM",
+  "bus": "I2C",
+  "address": "0x36",
+  "sda": {
+   "pad": "44",
+   "nrf": "P0.20",
+   "zephyr": "&gpio0 20"
+  },
+  "scl": {
+   "pad": "45",
+   "nrf": "P0.23",
+   "zephyr": "&gpio0 23"
+  },
+  "pullups": "4.7k on the board, on the switched dial rail",
+  "power_enable": {
+   "pad": "46",
+   "nrf": "P0.22",
+   "zephyr": "&gpio0 22",
+   "active": "low",
+   "note": "P-MOSFET feeds AS5600 and its pull-ups. High or floating = off. Wait at least 10 ms after power on. Set SDA and SCL to disconnected before power off. The sensor draws up to 6.5 mA in normal mode (AMS datasheet, from memory): turn it off in sleep, use LPM modes when awake. The dial cannot wake the keyboard."
+  },
+  "dir_pin": "GND: clockwise rotation seen from above increases the angle (check on the built unit)",
+  "pgo": "not connected",
+  "out": "not connected"
+ },
+ "battery": {
+  "sense": "internal: SAADC VDDHDIV5, ZMK compatible zmk,battery-nrf-vddh, no GPIO",
+  "cell": "1S LiPo about 300 mAh with its own protection circuit",
+  "charger": "MCP73831T-2ACI/OT, 4.20 V, 100 mA (PROG 10k)"
+ },
+ "power": {
+  "mode": "nRF52840 high voltage mode: battery through the slide switch to VDDH, VDD = 3.3 V made by REG0",
+  "regout0": "UICR REGOUT0 must be set to 3V3 by the bootloader or board code. Blank chips give 1.8 V.",
+  "dcdc": "No inductor on DCCH: REG0 in LDO mode. Do NOT enable CONFIG_BOARD_ENABLE_DCDC_HV. REG1 DC/DC: parts are inside the module according to Raytac, to be checked before enabling.",
+  "usb": "VBUS goes to pad 32. USB D- pad 34, D+ pad 35. The power switch must be ON for USB data; charging also works when it is OFF."
+ },
+ "clock": "No 32.768 kHz crystal: P0.00 and P0.01 are matrix columns. Use CONFIG_CLOCK_CONTROL_NRF_K32SRC_RC=y with calibration.",
+ "reset": {
+  "pad": "40",
+  "nrf": "P0.18",
+  "button": "SW2 to GND, internal pull-up",
+  "note": "needs PSELRESET, set by the usual Adafruit nRF52 bootloader or CONFIG_GPIO_AS_PINRESET"
+ },
+ "swd": {
+  "swdio": "pad 51, TP1",
+  "swdclk": "pad 53, TP2",
+  "reset": "TP3",
+  "vdd": "TP4",
+  "gnd": "TP5"
+ },
+ "leds": {
+  "gpio_leds": "none",
+  "charge": "D79 on the charger STAT pin only, not visible to the firmware"
+ },
+ "low_frequency_only_pins": {
+  "source": "Raytac MDBT50Q datasheet section 2.4 and 2.5",
+  "pins": [
+   "P0.02",
+   "P0.03",
+   "P0.09",
+   "P0.10",
+   "P0.28",
+   "P0.29",
+   "P0.30",
+   "P0.31",
+   "P1.01",
+   "P1.02",
+   "P1.03",
+   "P1.04",
+   "P1.05",
+   "P1.06",
+   "P1.07",
+   "P1.10",
+   "P1.11",
+   "P1.12",
+   "P1.13",
+   "P1.14",
+   "P1.15"
+  ],
+  "used_here": "none"
+ },
+ "spare": {
+  "pads": {
+   "47": "P1.00",
+   "48": "P0.24",
+   "49": "P0.25"
+  },
+  "note": "not routed"
+ }
+}

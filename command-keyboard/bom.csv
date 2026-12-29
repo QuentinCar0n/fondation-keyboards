@@ -1,0 +1,34 @@
+group,item,part,quantity,reference,source,link,note,checked
+board,Radio and USB module,ESP32-S3-WROOM-1-N8R2,1,U1,LCSC C2913204,https://jlcpcb.com/partdetail/C2913204,,2026-12-28
+board,100 nF capacitor 0402,100n,6,"C1,C10,C11,C12,C13,C14",LCSC C1525,https://jlcpcb.com/partdetail/C1525,,2026-12-28
+board,10 uF capacitor 0603,10u,3,"C2,C3,C9",LCSC C19702,https://jlcpcb.com/partdetail/C19702,,2026-12-28
+board,10k ohm resistor 0402,10k,3,"R1,R2,R26",LCSC C25744,https://jlcpcb.com/partdetail/C25744,,2026-12-28
+board,1 uF capacitor 0402,1u,2,"C4,C7",LCSC C52923,https://jlcpcb.com/partdetail/C52923,,2026-12-28
+board,22 ohm resistor 0402,22,2,"R3,R4",LCSC C25092,https://jlcpcb.com/partdetail/C25092,,2026-12-28
+board,MX hot-swap socket,CPG151101S11-16,10,"JK1,JK2,JK3,JK4,JK5,JK6,JA1,JA2,JA3,JA4",LCSC C41430893,https://jlcpcb.com/partdetail/C41430893,,2026-12-28
+board,1k ohm resistor 0402,1k,13,"R5,R6,R7,R8,R9,R10,R11,R12,R13,R14,R18,R19,R20",LCSC C11702,https://jlcpcb.com/partdetail/C11702,,2026-12-28
+board,Rotary encoder with push,EC11E15244G1,1,ENC1,LCSC C370970,https://jlcpcb.com/partdetail/C370970,,2026-12-28
+board,2.2k ohm resistor 0402,2.2k,2,"R15,R16",LCSC C25879,https://jlcpcb.com/partdetail/C25879,,2026-12-28
+board,4.7k ohm resistor 0402,4.7k,1,R17,LCSC C25900,https://jlcpcb.com/partdetail/C25900,,2026-12-28
+board,10 nF capacitor 0402,10n,2,"C5,C6",LCSC C15195,https://jlcpcb.com/partdetail/C15195,,2026-12-28
+board,USB-C receptacle,TYPE-C-31-M-12,1,J1,LCSC C165948,https://jlcpcb.com/partdetail/C165948,,2026-12-28
+board,USB ESD protection,USBLC6-2SC6,1,U2,LCSC C7519,https://jlcpcb.com/partdetail/C7519,,2026-12-28
+board,5.1k ohm resistor 0402,5.1k,2,"R21,R22",LCSC C25905,https://jlcpcb.com/partdetail/C25905,,2026-12-28
+board,3.17 V regulator (adjustable),TLV75901PDRVR,1,U3,LCSC C544759,https://jlcpcb.com/partdetail/C544759,,2026-12-28
+board,4.7 uF capacitor 0603,4.7u,1,C8,LCSC C19666,https://jlcpcb.com/partdetail/C19666,,2026-12-28
+board,39k ohm resistor 0402,39k,1,R23,LCSC C25783,https://jlcpcb.com/partdetail/C25783,,2026-12-28
+board,8.2k ohm resistor 0402,8.2k,1,R24,LCSC C25924,https://jlcpcb.com/partdetail/C25924,,2026-12-28
+board,LED data level shifter,SN74AHCT1G125DBVR,1,U4,LCSC C7484,https://jlcpcb.com/partdetail/C7484,,2026-12-28
+board,330 ohm resistor 0402,330,1,R25,LCSC C25104,https://jlcpcb.com/partdetail/C25104,,2026-12-28
+board,Reverse mount RGB LED,SK6812MINI-E,4,"D4,D3,D2,D1",LCSC C5149201,https://jlcpcb.com/partdetail/C5149201,,2026-12-28
+mechanical,Printed base,print/base.3mf,1,,own design,,"PETG or PLA, about 94 g",2026-12-28
+mechanical,Printed knob,print/knob.3mf,1,,own design,,print head down,2026-12-28
+mechanical,White keycaps,print/keycaps-white-x6.3mf,6,K1-K6,own design,,"white resin, or 1u DSA caps from https://www.adafruit.com/product/4999",2026-12-28
+mechanical,Frosted keycaps,print/keycaps-frosted-x4.3mf,4,A1-A4,own design,,"translucent resin, or 1u translucent caps from https://www.adafruit.com/product/4956",2026-12-28
+mechanical,MX switch with clear top,Gateron G Pro 3.0 White,10,,KBDfans,https://kbdfans.com/products/gateron-g-pro-3-0-white-switches,second choice: https://cannonkeys.com/products/gateron-pro-3-0-red-linear-switch,2026-12-28
+mechanical,Steel ballast bar,"16 x 16 x 130 mm, about 261 g",1,,Zoro (5/8 in bar),https://www.zoro.com/zoro-select-cold-rolled-bar-csq1018625-108/i/G215771235/,cut to 130 mm,2026-12-28
+mechanical,Button head screw,"M3 x 6, black",6,,not sourced,,,
+mechanical,Heat-set insert,"M3, 4.0 mm hole, up to 5.5 mm long",6,,not sourced,,,
+mechanical,Adhesive foot,"10 mm diameter, 3 mm high",4,,not sourced,,,
+mechanical,Insulating tape and double-sided adhesive,,1,,not sourced,,,
+mechanical,USB-C cable,,1,,not sourced,,,

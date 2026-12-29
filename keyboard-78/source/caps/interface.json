@@ -1,0 +1,1801 @@
+{
+ "units": "mm",
+ "status": "DRAFT, calculated, not built, not tested",
+ "coordinates": "same as ../layout.json: x right, y down towards user, z=0 PCB top",
+ "principle": "One PG1316S per key. Keys of 1.5u and more also have a 0.8 mm spring steel anti-tilt wire: bar clipped in the cap, two bent arms, each tip held under a wire staple soldered in the PCB. Kailh's own 1.5u, 2u and space cap drawings show clips for round wire of the same kind. 1.25u has none.",
+ "switch": {
+  "part": "Kailh CPG1316S01D02",
+  "orientation": "The two moving wings must face left and right (13.5 mm side along x). Footprint rotation 0 or 180 only, never 90, or no cap fits.",
+  "frame": [
+   13.5,
+   13.0
+  ],
+  "land_pattern_outline": [
+   14.7,
+   14.0
+  ],
+  "cap_travel": 1.8,
+  "cap_top_z_rest": 4.3,
+  "cap_top_z_pressed": 2.5,
+  "cap_skirt_z_rest": 1.95,
+  "cap_skirt_z_pressed": 0.15
+ },
+ "staple": {
+  "what": "U of 0.5 mm tinned copper-clad steel or tinned copper wire, hand soldered from below after reflow",
+  "pitch_x": 3.0,
+  "inner_height_above_pcb": 0.95,
+  "top_z": 1.45,
+  "bottom_protrusion_max": 0.6,
+  "count": 16
+ },
+ "top_parts_under_caps": "Outside every switch frame: nothing taller than 0.10 mm inside a cap skirt ring (cap edge to 1.0 mm inside), nothing taller than 1.3 mm elsewhere under a cap. Under the switch: see the Kailh drawing",
+ "bottom": "Case: leave 0.8 mm clear below the staple holes.",
+ "switches": [
+  {
+   "ref": "K1",
+   "key": "K1",
+   "name": "Esc",
+   "x": 14.288,
+   "y": 9.525,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K2",
+   "key": "K2",
+   "name": "F1",
+   "x": 38.1,
+   "y": 9.525,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K3",
+   "key": "K3",
+   "name": "F2",
+   "x": 57.15,
+   "y": 9.525,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K4",
+   "key": "K4",
+   "name": "F3",
+   "x": 76.2,
+   "y": 9.525,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K5",
+   "key": "K5",
+   "name": "F4",
+   "x": 95.25,
+   "y": 9.525,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K6",
+   "key": "K6",
+   "name": "F5",
+   "x": 114.3,
+   "y": 9.525,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K7",
+   "key": "K7",
+   "name": "F6",
+   "x": 133.35,
+   "y": 9.525,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K8",
+   "key": "K8",
+   "name": "F7",
+   "x": 152.4,
+   "y": 9.525,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K9",
+   "key": "K9",
+   "name": "F8",
+   "x": 171.45,
+   "y": 9.525,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K10",
+   "key": "K10",
+   "name": "F9",
+   "x": 190.5,
+   "y": 9.525,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K11",
+   "key": "K11",
+   "name": "F10",
+   "x": 209.55,
+   "y": 9.525,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K12",
+   "key": "K12",
+   "name": "F11",
+   "x": 228.6,
+   "y": 9.525,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K13",
+   "key": "K13",
+   "name": "F12",
+   "x": 247.65,
+   "y": 9.525,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K14",
+   "key": "K14",
+   "name": "`",
+   "x": 9.525,
+   "y": 28.575,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K15",
+   "key": "K15",
+   "name": "1",
+   "x": 28.575,
+   "y": 28.575,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K16",
+   "key": "K16",
+   "name": "2",
+   "x": 47.625,
+   "y": 28.575,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K17",
+   "key": "K17",
+   "name": "3",
+   "x": 66.675,
+   "y": 28.575,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K18",
+   "key": "K18",
+   "name": "4",
+   "x": 85.725,
+   "y": 28.575,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K19",
+   "key": "K19",
+   "name": "5",
+   "x": 104.775,
+   "y": 28.575,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K20",
+   "key": "K20",
+   "name": "6",
+   "x": 123.825,
+   "y": 28.575,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K21",
+   "key": "K21",
+   "name": "7",
+   "x": 142.875,
+   "y": 28.575,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K22",
+   "key": "K22",
+   "name": "8",
+   "x": 161.925,
+   "y": 28.575,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K23",
+   "key": "K23",
+   "name": "9",
+   "x": 180.975,
+   "y": 28.575,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K24",
+   "key": "K24",
+   "name": "0",
+   "x": 200.025,
+   "y": 28.575,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K25",
+   "key": "K25",
+   "name": "-",
+   "x": 219.075,
+   "y": 28.575,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K26",
+   "key": "K26",
+   "name": "=",
+   "x": 238.125,
+   "y": 28.575,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K27",
+   "key": "K27",
+   "name": "Delete",
+   "x": 261.938,
+   "y": 28.575,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K28",
+   "key": "K28",
+   "name": "Tab",
+   "x": 14.288,
+   "y": 47.625,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K29",
+   "key": "K29",
+   "name": "Q",
+   "x": 38.1,
+   "y": 47.625,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K30",
+   "key": "K30",
+   "name": "W",
+   "x": 57.15,
+   "y": 47.625,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K31",
+   "key": "K31",
+   "name": "E",
+   "x": 76.2,
+   "y": 47.625,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K32",
+   "key": "K32",
+   "name": "R",
+   "x": 95.25,
+   "y": 47.625,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K33",
+   "key": "K33",
+   "name": "T",
+   "x": 114.3,
+   "y": 47.625,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K34",
+   "key": "K34",
+   "name": "Y",
+   "x": 133.35,
+   "y": 47.625,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K35",
+   "key": "K35",
+   "name": "U",
+   "x": 152.4,
+   "y": 47.625,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K36",
+   "key": "K36",
+   "name": "I",
+   "x": 171.45,
+   "y": 47.625,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K37",
+   "key": "K37",
+   "name": "O",
+   "x": 190.5,
+   "y": 47.625,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K38",
+   "key": "K38",
+   "name": "P",
+   "x": 209.55,
+   "y": 47.625,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K39",
+   "key": "K39",
+   "name": "[",
+   "x": 228.6,
+   "y": 47.625,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K40",
+   "key": "K40",
+   "name": "]",
+   "x": 247.65,
+   "y": 47.625,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K41",
+   "key": "K41",
+   "name": "\\",
+   "x": 266.7,
+   "y": 47.625,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K42",
+   "key": "K42",
+   "name": "Caps",
+   "x": 16.669,
+   "y": 66.675,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K43",
+   "key": "K43",
+   "name": "A",
+   "x": 42.863,
+   "y": 66.675,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K44",
+   "key": "K44",
+   "name": "S",
+   "x": 61.913,
+   "y": 66.675,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K45",
+   "key": "K45",
+   "name": "D",
+   "x": 80.963,
+   "y": 66.675,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K46",
+   "key": "K46",
+   "name": "F",
+   "x": 100.013,
+   "y": 66.675,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K47",
+   "key": "K47",
+   "name": "G",
+   "x": 119.062,
+   "y": 66.675,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K48",
+   "key": "K48",
+   "name": "H",
+   "x": 138.113,
+   "y": 66.675,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K49",
+   "key": "K49",
+   "name": "J",
+   "x": 157.162,
+   "y": 66.675,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K50",
+   "key": "K50",
+   "name": "K",
+   "x": 176.213,
+   "y": 66.675,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K51",
+   "key": "K51",
+   "name": "L",
+   "x": 195.263,
+   "y": 66.675,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K52",
+   "key": "K52",
+   "name": ";",
+   "x": 214.312,
+   "y": 66.675,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K53",
+   "key": "K53",
+   "name": "'",
+   "x": 233.363,
+   "y": 66.675,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K54",
+   "key": "K54",
+   "name": "Enter",
+   "x": 259.556,
+   "y": 66.675,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K55",
+   "key": "K55",
+   "name": "LShift",
+   "x": 21.431,
+   "y": 85.725,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K56",
+   "key": "K56",
+   "name": "Z",
+   "x": 52.388,
+   "y": 85.725,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K57",
+   "key": "K57",
+   "name": "X",
+   "x": 71.438,
+   "y": 85.725,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K58",
+   "key": "K58",
+   "name": "C",
+   "x": 90.487,
+   "y": 85.725,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K59",
+   "key": "K59",
+   "name": "V",
+   "x": 109.538,
+   "y": 85.725,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K60",
+   "key": "K60",
+   "name": "B",
+   "x": 128.588,
+   "y": 85.725,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K61",
+   "key": "K61",
+   "name": "N",
+   "x": 147.638,
+   "y": 85.725,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K62",
+   "key": "K62",
+   "name": "M",
+   "x": 166.688,
+   "y": 85.725,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K63",
+   "key": "K63",
+   "name": ",",
+   "x": 185.738,
+   "y": 85.725,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K64",
+   "key": "K64",
+   "name": ".",
+   "x": 204.787,
+   "y": 85.725,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K65",
+   "key": "K65",
+   "name": "/",
+   "x": 223.838,
+   "y": 85.725,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K66",
+   "key": "K66",
+   "name": "RShift",
+   "x": 245.269,
+   "y": 85.725,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K67",
+   "key": "K67",
+   "name": "Up",
+   "x": 266.7,
+   "y": 85.725,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K68",
+   "key": "K68",
+   "name": "Fn",
+   "x": 9.525,
+   "y": 104.775,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K69",
+   "key": "K69",
+   "name": "LCtrl",
+   "x": 28.575,
+   "y": 104.775,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K70",
+   "key": "K70",
+   "name": "LOpt",
+   "x": 47.625,
+   "y": 104.775,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K71",
+   "key": "K71",
+   "name": "LCmd",
+   "x": 69.056,
+   "y": 104.775,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K72",
+   "key": "K72",
+   "name": "Space",
+   "x": 138.113,
+   "y": 104.775,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K72L",
+   "key": "K72",
+   "name": "Space fallback L",
+   "x": 95.113,
+   "y": 104.775,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": false,
+   "role": "fallback, in parallel with K72 (same row, column and diode). Fit these two INSTEAD of the main switch and the wires"
+  },
+  {
+   "ref": "K72R",
+   "key": "K72",
+   "name": "Space fallback R",
+   "x": 181.113,
+   "y": 104.775,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": false,
+   "role": "fallback, in parallel with K72 (same row, column and diode). Fit these two INSTEAD of the main switch and the wires"
+  },
+  {
+   "ref": "K73",
+   "key": "K73",
+   "name": "RCmd",
+   "x": 207.169,
+   "y": 104.775,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K74",
+   "key": "K74",
+   "name": "ROpt",
+   "x": 228.6,
+   "y": 104.775,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K75",
+   "key": "K75",
+   "name": "Left",
+   "x": 247.65,
+   "y": 104.775,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K76",
+   "key": "K76",
+   "name": "Down",
+   "x": 266.7,
+   "y": 104.775,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K77",
+   "key": "K77",
+   "name": "Right",
+   "x": 285.75,
+   "y": 104.775,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  },
+  {
+   "ref": "K78",
+   "key": "K78",
+   "name": "Fondation",
+   "x": 266.7,
+   "y": 9.525,
+   "rot_allowed_deg": [
+    0,
+    180
+   ],
+   "populate": true,
+   "role": "main"
+  }
+ ],
+ "wires": [
+  {
+   "id": "K1_front",
+   "key": "K1",
+   "wire_d": 0.8,
+   "bar_y": 17.025,
+   "arm_x": [
+    4.088,
+    24.488
+   ],
+   "arm_end_y": 10.275,
+   "staple_y": 11.025
+  },
+  {
+   "id": "K27_front",
+   "key": "K27",
+   "wire_d": 0.8,
+   "bar_y": 36.075,
+   "arm_x": [
+    251.738,
+    272.138
+   ],
+   "arm_end_y": 29.325,
+   "staple_y": 30.075
+  },
+  {
+   "id": "K28_front",
+   "key": "K28",
+   "wire_d": 0.8,
+   "bar_y": 55.125,
+   "arm_x": [
+    4.088,
+    24.488
+   ],
+   "arm_end_y": 48.375,
+   "staple_y": 49.125
+  },
+  {
+   "id": "K42_front",
+   "key": "K42",
+   "wire_d": 0.8,
+   "bar_y": 74.175,
+   "arm_x": [
+    4.269,
+    29.069
+   ],
+   "arm_end_y": 67.425,
+   "staple_y": 68.175
+  },
+  {
+   "id": "K54_front",
+   "key": "K54",
+   "wire_d": 0.8,
+   "bar_y": 74.175,
+   "arm_x": [
+    247.156,
+    271.956
+   ],
+   "arm_end_y": 67.425,
+   "staple_y": 68.175
+  },
+  {
+   "id": "K55_front",
+   "key": "K55",
+   "wire_d": 0.8,
+   "bar_y": 93.225,
+   "arm_x": [
+    4.431,
+    38.431
+   ],
+   "arm_end_y": 86.475,
+   "staple_y": 87.225
+  },
+  {
+   "id": "K72_front",
+   "key": "K72",
+   "wire_d": 0.8,
+   "bar_y": 112.275,
+   "arm_x": [
+    84.913,
+    191.313
+   ],
+   "arm_end_y": 105.525,
+   "staple_y": 106.275
+  },
+  {
+   "id": "K72_rear",
+   "key": "K72",
+   "wire_d": 0.8,
+   "bar_y": 97.275,
+   "arm_x": [
+    84.913,
+    191.313
+   ],
+   "arm_end_y": 104.025,
+   "staple_y": 103.275
+  }
+ ],
+ "holes": [
+  {
+   "id": "K1_front_La",
+   "type": "plated",
+   "x": 2.588,
+   "y": 11.025,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K1_front_Lb",
+   "type": "plated",
+   "x": 5.588,
+   "y": 11.025,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K1_front_L_slot",
+   "type": "NPTH slot",
+   "x": 4.088,
+   "y": 10.225,
+   "size_x": 1.1,
+   "size_y": 1.6,
+   "why": "the arm tip dips below the PCB surface at rest"
+  },
+  {
+   "id": "K1_front_Ra",
+   "type": "plated",
+   "x": 22.988,
+   "y": 11.025,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K1_front_Rb",
+   "type": "plated",
+   "x": 25.988,
+   "y": 11.025,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K1_front_R_slot",
+   "type": "NPTH slot",
+   "x": 24.488,
+   "y": 10.225,
+   "size_x": 1.1,
+   "size_y": 1.6,
+   "why": "the arm tip dips below the PCB surface at rest"
+  },
+  {
+   "id": "K27_front_La",
+   "type": "plated",
+   "x": 250.238,
+   "y": 30.075,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K27_front_Lb",
+   "type": "plated",
+   "x": 253.238,
+   "y": 30.075,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K27_front_L_slot",
+   "type": "NPTH slot",
+   "x": 251.738,
+   "y": 29.275,
+   "size_x": 1.1,
+   "size_y": 1.6,
+   "why": "the arm tip dips below the PCB surface at rest"
+  },
+  {
+   "id": "K27_front_Ra",
+   "type": "plated",
+   "x": 270.638,
+   "y": 30.075,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K27_front_Rb",
+   "type": "plated",
+   "x": 273.638,
+   "y": 30.075,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K27_front_R_slot",
+   "type": "NPTH slot",
+   "x": 272.138,
+   "y": 29.275,
+   "size_x": 1.1,
+   "size_y": 1.6,
+   "why": "the arm tip dips below the PCB surface at rest"
+  },
+  {
+   "id": "K28_front_La",
+   "type": "plated",
+   "x": 2.588,
+   "y": 49.125,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K28_front_Lb",
+   "type": "plated",
+   "x": 5.588,
+   "y": 49.125,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K28_front_L_slot",
+   "type": "NPTH slot",
+   "x": 4.088,
+   "y": 48.325,
+   "size_x": 1.1,
+   "size_y": 1.6,
+   "why": "the arm tip dips below the PCB surface at rest"
+  },
+  {
+   "id": "K28_front_Ra",
+   "type": "plated",
+   "x": 22.988,
+   "y": 49.125,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K28_front_Rb",
+   "type": "plated",
+   "x": 25.988,
+   "y": 49.125,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K28_front_R_slot",
+   "type": "NPTH slot",
+   "x": 24.488,
+   "y": 48.325,
+   "size_x": 1.1,
+   "size_y": 1.6,
+   "why": "the arm tip dips below the PCB surface at rest"
+  },
+  {
+   "id": "K42_front_La",
+   "type": "plated",
+   "x": 2.769,
+   "y": 68.175,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K42_front_Lb",
+   "type": "plated",
+   "x": 5.769,
+   "y": 68.175,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K42_front_L_slot",
+   "type": "NPTH slot",
+   "x": 4.269,
+   "y": 67.375,
+   "size_x": 1.1,
+   "size_y": 1.6,
+   "why": "the arm tip dips below the PCB surface at rest"
+  },
+  {
+   "id": "K42_front_Ra",
+   "type": "plated",
+   "x": 27.569,
+   "y": 68.175,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K42_front_Rb",
+   "type": "plated",
+   "x": 30.569,
+   "y": 68.175,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K42_front_R_slot",
+   "type": "NPTH slot",
+   "x": 29.069,
+   "y": 67.375,
+   "size_x": 1.1,
+   "size_y": 1.6,
+   "why": "the arm tip dips below the PCB surface at rest"
+  },
+  {
+   "id": "K54_front_La",
+   "type": "plated",
+   "x": 245.656,
+   "y": 68.175,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K54_front_Lb",
+   "type": "plated",
+   "x": 248.656,
+   "y": 68.175,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K54_front_L_slot",
+   "type": "NPTH slot",
+   "x": 247.156,
+   "y": 67.375,
+   "size_x": 1.1,
+   "size_y": 1.6,
+   "why": "the arm tip dips below the PCB surface at rest"
+  },
+  {
+   "id": "K54_front_Ra",
+   "type": "plated",
+   "x": 270.456,
+   "y": 68.175,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K54_front_Rb",
+   "type": "plated",
+   "x": 273.456,
+   "y": 68.175,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K54_front_R_slot",
+   "type": "NPTH slot",
+   "x": 271.956,
+   "y": 67.375,
+   "size_x": 1.1,
+   "size_y": 1.6,
+   "why": "the arm tip dips below the PCB surface at rest"
+  },
+  {
+   "id": "K55_front_La",
+   "type": "plated",
+   "x": 2.931,
+   "y": 87.225,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K55_front_Lb",
+   "type": "plated",
+   "x": 5.931,
+   "y": 87.225,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K55_front_L_slot",
+   "type": "NPTH slot",
+   "x": 4.431,
+   "y": 86.425,
+   "size_x": 1.1,
+   "size_y": 1.6,
+   "why": "the arm tip dips below the PCB surface at rest"
+  },
+  {
+   "id": "K55_front_Ra",
+   "type": "plated",
+   "x": 36.931,
+   "y": 87.225,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K55_front_Rb",
+   "type": "plated",
+   "x": 39.931,
+   "y": 87.225,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K55_front_R_slot",
+   "type": "NPTH slot",
+   "x": 38.431,
+   "y": 86.425,
+   "size_x": 1.1,
+   "size_y": 1.6,
+   "why": "the arm tip dips below the PCB surface at rest"
+  },
+  {
+   "id": "K72_front_La",
+   "type": "plated",
+   "x": 83.413,
+   "y": 106.275,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K72_front_Lb",
+   "type": "plated",
+   "x": 86.413,
+   "y": 106.275,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K72_front_L_slot",
+   "type": "NPTH slot",
+   "x": 84.913,
+   "y": 105.475,
+   "size_x": 1.1,
+   "size_y": 1.6,
+   "why": "the arm tip dips below the PCB surface at rest"
+  },
+  {
+   "id": "K72_front_Ra",
+   "type": "plated",
+   "x": 189.813,
+   "y": 106.275,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K72_front_Rb",
+   "type": "plated",
+   "x": 192.813,
+   "y": 106.275,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K72_front_R_slot",
+   "type": "NPTH slot",
+   "x": 191.313,
+   "y": 105.475,
+   "size_x": 1.1,
+   "size_y": 1.6,
+   "why": "the arm tip dips below the PCB surface at rest"
+  },
+  {
+   "id": "K72_rear_La",
+   "type": "plated",
+   "x": 83.413,
+   "y": 103.275,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K72_rear_Lb",
+   "type": "plated",
+   "x": 86.413,
+   "y": 103.275,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K72_rear_L_slot",
+   "type": "NPTH slot",
+   "x": 84.913,
+   "y": 104.075,
+   "size_x": 1.1,
+   "size_y": 1.6,
+   "why": "the arm tip dips below the PCB surface at rest"
+  },
+  {
+   "id": "K72_rear_Ra",
+   "type": "plated",
+   "x": 189.813,
+   "y": 103.275,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K72_rear_Rb",
+   "type": "plated",
+   "x": 192.813,
+   "y": 103.275,
+   "drill": 0.8,
+   "pad": 1.2,
+   "net": "none or GND"
+  },
+  {
+   "id": "K72_rear_R_slot",
+   "type": "NPTH slot",
+   "x": 191.313,
+   "y": 104.075,
+   "size_x": 1.1,
+   "size_y": 1.6,
+   "why": "the arm tip dips below the PCB surface at rest"
+  }
+ ],
+ "keepouts": [
+  {
+   "id": "K1_front_armL",
+   "x0": 1.938,
+   "x1": 6.238,
+   "y0": 9.325,
+   "y1": 17.525,
+   "rule": "no top parts; tracks under mask allowed outside the holes"
+  },
+  {
+   "id": "K1_front_armR",
+   "x0": 22.338,
+   "x1": 26.638,
+   "y0": 9.325,
+   "y1": 17.525,
+   "rule": "no top parts; tracks under mask allowed outside the holes"
+  },
+  {
+   "id": "K1_front_bar",
+   "x0": 3.488,
+   "x1": 25.088,
+   "y0": 16.525,
+   "y1": 17.525,
+   "rule": "no top parts, no vias with solder bumps; tracks under mask allowed"
+  },
+  {
+   "id": "K27_front_armL",
+   "x0": 249.588,
+   "x1": 253.888,
+   "y0": 28.375,
+   "y1": 36.575,
+   "rule": "no top parts; tracks under mask allowed outside the holes"
+  },
+  {
+   "id": "K27_front_armR",
+   "x0": 269.988,
+   "x1": 274.288,
+   "y0": 28.375,
+   "y1": 36.575,
+   "rule": "no top parts; tracks under mask allowed outside the holes"
+  },
+  {
+   "id": "K27_front_bar",
+   "x0": 251.138,
+   "x1": 272.738,
+   "y0": 35.575,
+   "y1": 36.575,
+   "rule": "no top parts, no vias with solder bumps; tracks under mask allowed"
+  },
+  {
+   "id": "K28_front_armL",
+   "x0": 1.938,
+   "x1": 6.238,
+   "y0": 47.425,
+   "y1": 55.625,
+   "rule": "no top parts; tracks under mask allowed outside the holes"
+  },
+  {
+   "id": "K28_front_armR",
+   "x0": 22.338,
+   "x1": 26.638,
+   "y0": 47.425,
+   "y1": 55.625,
+   "rule": "no top parts; tracks under mask allowed outside the holes"
+  },
+  {
+   "id": "K28_front_bar",
+   "x0": 3.488,
+   "x1": 25.088,
+   "y0": 54.625,
+   "y1": 55.625,
+   "rule": "no top parts, no vias with solder bumps; tracks under mask allowed"
+  },
+  {
+   "id": "K42_front_armL",
+   "x0": 2.119,
+   "x1": 6.419,
+   "y0": 66.475,
+   "y1": 74.675,
+   "rule": "no top parts; tracks under mask allowed outside the holes"
+  },
+  {
+   "id": "K42_front_armR",
+   "x0": 26.919,
+   "x1": 31.219,
+   "y0": 66.475,
+   "y1": 74.675,
+   "rule": "no top parts; tracks under mask allowed outside the holes"
+  },
+  {
+   "id": "K42_front_bar",
+   "x0": 3.669,
+   "x1": 29.669,
+   "y0": 73.675,
+   "y1": 74.675,
+   "rule": "no top parts, no vias with solder bumps; tracks under mask allowed"
+  },
+  {
+   "id": "K54_front_armL",
+   "x0": 245.006,
+   "x1": 249.306,
+   "y0": 66.475,
+   "y1": 74.675,
+   "rule": "no top parts; tracks under mask allowed outside the holes"
+  },
+  {
+   "id": "K54_front_armR",
+   "x0": 269.806,
+   "x1": 274.106,
+   "y0": 66.475,
+   "y1": 74.675,
+   "rule": "no top parts; tracks under mask allowed outside the holes"
+  },
+  {
+   "id": "K54_front_bar",
+   "x0": 246.556,
+   "x1": 272.556,
+   "y0": 73.675,
+   "y1": 74.675,
+   "rule": "no top parts, no vias with solder bumps; tracks under mask allowed"
+  },
+  {
+   "id": "K55_front_armL",
+   "x0": 2.281,
+   "x1": 6.581,
+   "y0": 85.525,
+   "y1": 93.725,
+   "rule": "no top parts; tracks under mask allowed outside the holes"
+  },
+  {
+   "id": "K55_front_armR",
+   "x0": 36.281,
+   "x1": 40.581,
+   "y0": 85.525,
+   "y1": 93.725,
+   "rule": "no top parts; tracks under mask allowed outside the holes"
+  },
+  {
+   "id": "K55_front_bar",
+   "x0": 3.831,
+   "x1": 39.031,
+   "y0": 92.725,
+   "y1": 93.725,
+   "rule": "no top parts, no vias with solder bumps; tracks under mask allowed"
+  },
+  {
+   "id": "K72_front_armL",
+   "x0": 82.763,
+   "x1": 87.063,
+   "y0": 104.575,
+   "y1": 112.775,
+   "rule": "no top parts; tracks under mask allowed outside the holes"
+  },
+  {
+   "id": "K72_front_armR",
+   "x0": 189.163,
+   "x1": 193.463,
+   "y0": 104.575,
+   "y1": 112.775,
+   "rule": "no top parts; tracks under mask allowed outside the holes"
+  },
+  {
+   "id": "K72_front_bar",
+   "x0": 84.313,
+   "x1": 191.913,
+   "y0": 111.775,
+   "y1": 112.775,
+   "rule": "no top parts, no vias with solder bumps; tracks under mask allowed"
+  },
+  {
+   "id": "K72_rear_armL",
+   "x0": 82.763,
+   "x1": 87.063,
+   "y0": 96.775,
+   "y1": 104.975,
+   "rule": "no top parts; tracks under mask allowed outside the holes"
+  },
+  {
+   "id": "K72_rear_armR",
+   "x0": 189.163,
+   "x1": 193.463,
+   "y0": 96.775,
+   "y1": 104.975,
+   "rule": "no top parts; tracks under mask allowed outside the holes"
+  },
+  {
+   "id": "K72_rear_bar",
+   "x0": 84.313,
+   "x1": 191.913,
+   "y0": 96.775,
+   "y1": 97.775,
+   "rule": "no top parts, no vias with solder bumps; tracks under mask allowed"
+  }
+ ]
+}

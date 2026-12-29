@@ -1,0 +1,63 @@
+{
+ "units": "mm",
+ "owner": "main agent (mechanics); the PCB follows it",
+ "z0": "PCB top",
+ "pcb": {
+  "thickness": 1.0,
+  "outline": "layout.json pcb: rounded rectangle + usb_tab towards the rear - battery_notch"
+ },
+ "usb_c": {
+  "cx": 286.15,
+  "mouth_y": -5.4,
+  "max_height": 3.3,
+  "note": "top mount, shell slightly over the tab edge"
+ },
+ "module": {
+  "suggested": "MDBT50Q-1MV2 (10.5x15.5x2.2)",
+  "cx": 287.6,
+  "cy": 18.5,
+  "antenna_side": "+x, module end at the right board edge x=295.8",
+  "keepout": "no copper on any layer under the antenna"
+ },
+ "battery": {
+  "x0": 278.0,
+  "x1": 295.0,
+  "y0": 30.5,
+  "y1": 70.5,
+  "z0": -1.6,
+  "z1": 3.4,
+  "max_size": [
+   17,
+   40,
+   5.0
+  ],
+  "connector": "low profile, in the strip between module and notch or y 72 to 74"
+ },
+ "dial_sensor": {
+  "cx": 286.15,
+  "cy": 83.0,
+  "package": "AS5600 SOIC-8, height 1.75",
+  "magnet_bottom_z": 4.0,
+  "air_gap": 2.25,
+  "note": "nothing else taller than 1.75 within 9 mm of the centre"
+ },
+ "top_max": {
+  "strip": 3.4,
+  "under_caps": "see caps/interface.json"
+ },
+ "bottom": {
+  "components": "none",
+  "free_below_pcb": 0.8,
+  "note": "tray pads support the board: bottom solder mask and tracks allowed, no exposed copper except staples and test pads in the strip"
+ },
+ "pcb_holes": {
+  "mounting": [],
+  "note": "no screws through the board: frame lip clamps 0.8 mm of the board edge. Keep components and vias 1.2 mm from the edge"
+ },
+ "case": {
+  "floor": 1.2,
+  "bottom_z": -3.0,
+  "wall_top_z": 3.0,
+  "strip_top_z": 4.6
+ }
+}
