@@ -77,6 +77,8 @@ Tools: soldering iron with an insert tip, 2 mm hex key.
 
 It was compiled with the Arduino core for ESP32, version 3.3.11.
 
+The Fondation app does not respond to the command shortcuts yet.
+
 1. Open `firmware/clavier_v2/clavier_v2.ino` in the Arduino IDE.
 2. Select an ESP32-S3 board with 8 MB of flash.
 3. Hold agent key 4 while you connect USB. This starts the update mode.

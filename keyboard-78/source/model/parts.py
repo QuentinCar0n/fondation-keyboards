@@ -59,6 +59,8 @@ def cover():
     s=s.faces(">Z").edges().fillet(0.8)
     s=s.cut(rr(XS+.9,P["x1"]+CLR,YS+.9,.8,1.2,-1,ROOF))          # cavity
     u=H["usb_c"]; s=s.cut(box(u["cx"]-4.75,u["cx"]+4.75,.5,8,-1,3.5))
+    s=s.cut(box(XS+.45,XS+2,-26.2,-21.2,-1,1.3))                 # relief for three small parts of the real board
+    s=s.cut(box(P["x1"]-1,320,-81.6,-75.2,-1,2.6)).cut(box(C["x1"]-1.8,320,-83.0,-73.8,-1,3.0))   # power switch: slot with a wider mouth
     s=s.union(cyl(DX,DY,7.0,STRIP-.1,6.3)).union(cyl(DX,DY,4.8,3.0,ROOF+.1))
     ring=cq.Workplane("XY",origin=(DX,DY,5.0)).circle(7.5).circle(6.7).extrude(.6); s=s.cut(ring)       # snap groove
     s=s.cut(cyl(DX,DY,3.9,3.7,8))                                # pocket of the magnet stem, floor 0.7

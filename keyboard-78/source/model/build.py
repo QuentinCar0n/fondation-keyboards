@@ -37,9 +37,12 @@ else:
     ft=m.foot(0,0); sc=m.screw(0,0)
     for i,(x,y) in enumerate(m.FEET): G["Case"].add(ft,name=f"foot_{i}",loc=cq.Location((x,y,0)),color=col["rubber"])
     for i,(x,y) in enumerate(m.SCREWS_F+m.SCREWS_C): G["Case"].add(sc,name=f"screw_{i}",loc=cq.Location((x,y,0)),color=col["steel"])
-    real=R/"pcb/board.step"
-    G["Board"].add(m.pcb(),name="pcb",color=col["board"])
-    for n,s in m.electronics().items(): G["Board"].add(s,name=n,color=col["battery" if n=="battery" else "steel" if n=="usb" else "black"])
+    real=R/"model/board_real.step"; e=m.electronics(); G["Board"].add(e["battery"],name="battery",color=col["battery"]);
+    for i,q in enumerate(cq.importers.importStep(str(real)).translate((0,0,-1.0)).solids().vals()):    # KiCad board; its switch bodies are left out, ours are drawn
+        b=q.BoundingBox(); x,y=(b.xmin+b.xmax)/2,-(b.ymin+b.ymax)/2
+        if b.xlen>200: G["Board"].add(q,name="pcb",color=col["board"]); continue
+        if any(abs(x-k["cx"])<7.4 and abs(y-k["cy"])<7.1 for k in m.K) and not(b.xlen<2 and b.ylen<1.2): continue
+        G["Board"].add(q,name=f"part_{i}",color=col["steel" if (b.xlen>10 and b.zmin>.5) or (y<2.5 and 281<x<291) else "black"])
     G["Board"].add(m.magnet(),name="magnet",color=col["steel"])
     sw=m.switch(); stl=m.staple()
     pl=[h for h in m.I["holes"] if h["type"]=="plated"]
