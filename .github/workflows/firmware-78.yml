@@ -1,0 +1,24 @@
+name: 78-key firmware
+
+# The full ZMK build needs about 2 GB of tools, so it runs only when its files change, or by hand.
+on:
+  push:
+    branches: [main]
+    paths: ["keyboard-78/firmware/**", ".github/workflows/firmware-78.yml"]
+  pull_request:
+    paths: ["keyboard-78/firmware/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 -m pip install --user --break-system-packages uv
+      - run: ZK="$RUNNER_TEMP/zk" keyboard-78/firmware/setup.sh
+      - run: ZK="$RUNNER_TEMP/zk" keyboard-78/firmware/build.sh
+      - run: test -s keyboard-78/firmware/out/DRAFT-fondation78.uf2

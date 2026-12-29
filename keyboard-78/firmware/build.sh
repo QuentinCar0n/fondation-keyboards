@@ -1,5 +1,6 @@
 #!/bin/sh
-# Local build. Usage: ZK=<folder with venv, SDK 0.16.x and west workspace "ws/zmk"> ./build.sh
+# Local build. Usage: ZK=<folder made by setup.sh> ./build.sh
+# Extra arguments go to CMake: "./build.sh -DSHIELD=settings_reset" builds the firmware that clears the settings.
 set -e
 here=$(cd "$(dirname "$0")" && pwd)
 : "${ZK:?folder of the build workspace}"
@@ -18,5 +19,6 @@ case "$ZK" in /private/tmp/*) sed -i '' '/generator\/protoc /s#/private/tmp/#/tm
 west build -d "$ZK/build" -o=-j2
 mkdir -p "$here/out"
 cp "$ZK/build/zephyr/zmk.uf2" "$here/out/DRAFT-fondation78.uf2"
+cp "$ZK/build/zephyr/zmk.hex" "$here/out/DRAFT-fondation78.hex"
 cp "$ZK/build/zephyr/.config" "$here/out/DRAFT-build.config"
 cp "$ZK/build/zephyr/zephyr.dts" "$here/out/DRAFT-zephyr.dts"

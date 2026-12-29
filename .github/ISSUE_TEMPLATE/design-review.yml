@@ -1,0 +1,19 @@
+name: Design review
+description: Something in a schematic, board, case or parts list looks wrong or risky.
+labels: [design review]
+body:
+  - type: dropdown
+    id: keyboard
+    attributes: {label: Keyboard, options: [Command keyboard, 78-key keyboard, Both]}
+    validations: {required: true}
+  - type: input
+    id: place
+    attributes: {label: Where, description: "File, part reference, pin, net or page", placeholder: "keyboard-78/pcb, U4 pin 1"}
+    validations: {required: true}
+  - type: textarea
+    id: problem
+    attributes: {label: What looks wrong, description: "What you see, and what can happen"}
+    validations: {required: true}
+  - type: textarea
+    id: source
+    attributes: {label: Source, description: "Datasheet page, calculation or measurement. Link to it, do not attach files that you may not share."}

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 612" width="900" height="612" role="img" aria-labelledby="t d" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Key map of the command keyboard</title>
+<desc id="d">Seen from above: four agent keys and the dial at the back, six command keys in front, with what each sends.</desc>
+<rect x="0.0" y="0.0" width="900.0" height="612.0" rx="12" fill="#F3F6FA" stroke="none" stroke-width="1"/>
+<text x="20.0" y="34.0" font-size="20" fill="#16233B" text-anchor="start" font-weight="700">Command keyboard: key map</text>
+<text x="20.0" y="56.0" font-size="13" fill="#56637A" text-anchor="start" font-weight="400">Seen from above, USB at the back. Read from the firmware. Not tested on hardware, because no keyboard has been built.</text>
+<text x="316.4" y="80.0" font-size="12" fill="#56637A" text-anchor="middle" font-weight="400">USB-C</text>
+<rect x="290.4" y="86.0" width="52.0" height="10.0" rx="3" fill="#DFE7F0" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="19.0" y="92.0" width="861.4" height="377.6" rx="22" fill="#E9EFF6" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="47.5" y="291.5" width="126.0" height="132.0" rx="18" fill="#FFFFFF" stroke="#B4C0CF" stroke-width="1.4"/>
+<text x="110.5" y="327.5" font-size="17" fill="#16233B" text-anchor="middle" font-weight="700">Accept</text>
+<text x="110.5" y="345.5" font-size="11.5" fill="#56637A" text-anchor="middle" font-weight="400">label: Accepter</text>
+<text x="110.5" y="371.5" font-size="12.5" fill="#16233B" text-anchor="middle" font-weight="400">Ctrl Option Shift</text>
+<text x="110.5" y="389.5" font-size="15" fill="#1769AA" text-anchor="middle" font-weight="700">+ F13</text>
+<text x="110.5" y="409.5" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">K1, GPIO 14</text>
+<rect x="183.2" y="291.5" width="126.0" height="132.0" rx="18" fill="#FFFFFF" stroke="#B4C0CF" stroke-width="1.4"/>
+<text x="246.2" y="327.5" font-size="17" fill="#16233B" text-anchor="middle" font-weight="700">Continue</text>
+<text x="246.2" y="345.5" font-size="11.5" fill="#56637A" text-anchor="middle" font-weight="400">label: Continuer</text>
+<text x="246.2" y="371.5" font-size="12.5" fill="#16233B" text-anchor="middle" font-weight="400">Ctrl Option Shift</text>
+<text x="246.2" y="389.5" font-size="15" fill="#1769AA" text-anchor="middle" font-weight="700">+ F16</text>
+<text x="246.2" y="409.5" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">K2, GPIO 13</text>
+<rect x="318.9" y="291.5" width="126.0" height="132.0" rx="18" fill="#FFFFFF" stroke="#B4C0CF" stroke-width="1.4"/>
+<text x="381.9" y="327.5" font-size="17" fill="#16233B" text-anchor="middle" font-weight="700">Dictate</text>
+<text x="381.9" y="345.5" font-size="11.5" fill="#56637A" text-anchor="middle" font-weight="400">label: Dictée</text>
+<text x="381.9" y="371.5" font-size="12.5" fill="#16233B" text-anchor="middle" font-weight="400">Ctrl Option Shift</text>
+<text x="381.9" y="389.5" font-size="15" fill="#1769AA" text-anchor="middle" font-weight="700">+ F17</text>
+<text x="381.9" y="409.5" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">K3, GPIO 12</text>
+<rect x="454.5" y="291.5" width="126.0" height="132.0" rx="18" fill="#FFFFFF" stroke="#B4C0CF" stroke-width="1.4"/>
+<text x="517.5" y="327.5" font-size="17" fill="#16233B" text-anchor="middle" font-weight="700">Next chat</text>
+<text x="517.5" y="345.5" font-size="11.5" fill="#56637A" text-anchor="middle" font-weight="400">label: Chat suivant</text>
+<text x="517.5" y="371.5" font-size="12.5" fill="#16233B" text-anchor="middle" font-weight="400">Ctrl Option Shift</text>
+<text x="517.5" y="389.5" font-size="15" fill="#1769AA" text-anchor="middle" font-weight="700">+ F18</text>
+<text x="517.5" y="409.5" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">K4, GPIO 11</text>
+<rect x="590.2" y="291.5" width="126.0" height="132.0" rx="18" fill="#FFFFFF" stroke="#B4C0CF" stroke-width="1.4"/>
+<text x="653.2" y="327.5" font-size="17" fill="#16233B" text-anchor="middle" font-weight="700">Stop</text>
+<text x="653.2" y="345.5" font-size="11.5" fill="#56637A" text-anchor="middle" font-weight="400">label: Arrêter</text>
+<text x="653.2" y="371.5" font-size="12.5" fill="#16233B" text-anchor="middle" font-weight="400">Ctrl Option Shift</text>
+<text x="653.2" y="389.5" font-size="15" fill="#1769AA" text-anchor="middle" font-weight="700">+ F19</text>
+<text x="653.2" y="409.5" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">K5, GPIO 10</text>
+<rect x="726.0" y="291.5" width="126.0" height="132.0" rx="18" fill="#FFFFFF" stroke="#B4C0CF" stroke-width="1.4"/>
+<text x="789.0" y="327.5" font-size="17" fill="#16233B" text-anchor="middle" font-weight="700">Refuse</text>
+<text x="789.0" y="345.5" font-size="11.5" fill="#56637A" text-anchor="middle" font-weight="400">label: Refuser</text>
+<text x="789.0" y="371.5" font-size="12.5" fill="#16233B" text-anchor="middle" font-weight="400">Ctrl Option Shift</text>
+<text x="789.0" y="389.5" font-size="15" fill="#1769AA" text-anchor="middle" font-weight="700">+ F20</text>
+<text x="789.0" y="409.5" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">K6, GPIO 18</text>
+<rect x="47.5" y="132.2" width="126.0" height="132.0" rx="18" fill="#D6EBFA" stroke="#1769AA" stroke-width="1.4"/>
+<text x="110.5" y="168.2" font-size="17" fill="#16233B" text-anchor="middle" font-weight="700">Agent 1</text>
+<text x="110.5" y="186.2" font-size="11.5" fill="#56637A" text-anchor="middle" font-weight="400">lit, label: 1</text>
+<text x="110.5" y="212.2" font-size="12.5" fill="#16233B" text-anchor="middle" font-weight="400">Ctrl Option Shift</text>
+<text x="110.5" y="230.2" font-size="15" fill="#1769AA" text-anchor="middle" font-weight="700">+ 1</text>
+<text x="110.5" y="250.2" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">A1, GPIO 21</text>
+<rect x="183.2" y="132.2" width="126.0" height="132.0" rx="18" fill="#D6EBFA" stroke="#1769AA" stroke-width="1.4"/>
+<text x="246.2" y="168.2" font-size="17" fill="#16233B" text-anchor="middle" font-weight="700">Agent 2</text>
+<text x="246.2" y="186.2" font-size="11.5" fill="#56637A" text-anchor="middle" font-weight="400">lit, label: 2</text>
+<text x="246.2" y="212.2" font-size="12.5" fill="#16233B" text-anchor="middle" font-weight="400">Ctrl Option Shift</text>
+<text x="246.2" y="230.2" font-size="15" fill="#1769AA" text-anchor="middle" font-weight="700">+ 2</text>
+<text x="246.2" y="250.2" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">A2, GPIO 47</text>
+<rect x="318.9" y="132.2" width="126.0" height="132.0" rx="18" fill="#D6EBFA" stroke="#1769AA" stroke-width="1.4"/>
+<text x="381.9" y="168.2" font-size="17" fill="#16233B" text-anchor="middle" font-weight="700">Agent 3</text>
+<text x="381.9" y="186.2" font-size="11.5" fill="#56637A" text-anchor="middle" font-weight="400">lit, label: 3</text>
+<text x="381.9" y="212.2" font-size="12.5" fill="#16233B" text-anchor="middle" font-weight="400">Ctrl Option Shift</text>
+<text x="381.9" y="230.2" font-size="15" fill="#1769AA" text-anchor="middle" font-weight="700">+ 3</text>
+<text x="381.9" y="250.2" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">A3, GPIO 48</text>
+<rect x="454.5" y="132.2" width="126.0" height="132.0" rx="18" fill="#D6EBFA" stroke="#1769AA" stroke-width="1.4"/>
+<text x="517.5" y="168.2" font-size="17" fill="#16233B" text-anchor="middle" font-weight="700">Agent 4</text>
+<text x="517.5" y="186.2" font-size="11.5" fill="#56637A" text-anchor="middle" font-weight="400">lit, label: 4</text>
+<text x="517.5" y="212.2" font-size="12.5" fill="#16233B" text-anchor="middle" font-weight="400">Ctrl Option Shift</text>
+<text x="517.5" y="230.2" font-size="15" fill="#1769AA" text-anchor="middle" font-weight="700">+ 4</text>
+<text x="517.5" y="250.2" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">A4, GPIO 0</text>
+<circle cx="789.0" cy="198.2" r="66.0" fill="#FFFFFF" stroke="#16233B" stroke-width="1.6"/>
+<text x="789.0" y="164.2" font-size="17" fill="#16233B" text-anchor="middle" font-weight="700">Dial</text>
+<text x="789.0" y="184.2" font-size="12" fill="#16233B" text-anchor="middle" font-weight="400">Turn: mouse wheel</text>
+<text x="789.0" y="206.2" font-size="12" fill="#16233B" text-anchor="middle" font-weight="400">Push:</text>
+<text x="789.0" y="220.2" font-size="12" fill="#16233B" text-anchor="middle" font-weight="400">Ctrl Option Shift</text>
+<text x="789.0" y="237.2" font-size="14" fill="#1769AA" text-anchor="middle" font-weight="700">+ End</text>
+<text x="20.0" y="503.6" font-size="14" fill="#16233B" text-anchor="start" font-weight="700">Held keys</text>
+<text x="150.0" y="503.6" font-size="13" fill="#16233B" text-anchor="start" font-weight="400">Accept + Refuse for 5 seconds: forget the paired computer and open pairing.</text>
+<text x="150.0" y="523.6" font-size="13" fill="#16233B" text-anchor="start" font-weight="400">Agent 4 while you connect USB: start in update mode.</text>
+<text x="20.0" y="555.6" font-size="14" fill="#16233B" text-anchor="start" font-weight="700">Agent lights</text>
+<circle cx="157.0" cy="551.1" r="6.5" fill="#C5CFDB" stroke="none" stroke-width="1"/>
+<text x="170.0" y="555.6" font-size="13" fill="#16233B" text-anchor="start" font-weight="400">0 off</text>
+<circle cx="235.0" cy="551.1" r="6.5" fill="#2F7DF6" stroke="none" stroke-width="1"/>
+<text x="248.0" y="555.6" font-size="13" fill="#16233B" text-anchor="start" font-weight="400">1 working</text>
+<circle cx="345.0" cy="551.1" r="6.5" fill="#F2A100" stroke="none" stroke-width="1"/>
+<text x="358.0" y="555.6" font-size="13" fill="#16233B" text-anchor="start" font-weight="400">2 waiting</text>
+<circle cx="453.0" cy="551.1" r="6.5" fill="#22A559" stroke="none" stroke-width="1"/>
+<text x="466.0" y="555.6" font-size="13" fill="#16233B" text-anchor="start" font-weight="400">3 finished</text>
+<circle cx="563.0" cy="551.1" r="6.5" fill="#D7362B" stroke="none" stroke-width="1"/>
+<text x="576.0" y="555.6" font-size="13" fill="#16233B" text-anchor="start" font-weight="400">4 stopped</text>
+<text x="150.0" y="577.6" font-size="13" fill="#56637A" text-anchor="start" font-weight="400">The computer sends the four numbers. The lights go off 10 seconds after the last message.</text>
+</svg>

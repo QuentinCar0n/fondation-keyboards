@@ -1,0 +1,15 @@
+name: Problem with a file or a guide
+description: A broken link, an unclear step, a command that fails, a part that is no longer sold.
+labels: [documentation]
+body:
+  - type: input
+    id: file
+    attributes: {label: File or page}
+    validations: {required: true}
+  - type: textarea
+    id: problem
+    attributes: {label: What happened, description: "What you did, what you expected, what you got. Paste the error text."}
+    validations: {required: true}
+  - type: input
+    id: system
+    attributes: {label: System and tool versions, placeholder: "macOS, KiCad 10.0.8"}

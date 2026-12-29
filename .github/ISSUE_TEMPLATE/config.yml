@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem
+    url: https://github.com/QuentinCar0n/fondation-keyboards/security/advisories/new
+    about: Report it in private, not in a public issue.
+  - name: Documentation
+    url: https://github.com/QuentinCar0n/fondation-keyboards/tree/main/docs
+    about: Guides, parts lists, test plans and known issues.

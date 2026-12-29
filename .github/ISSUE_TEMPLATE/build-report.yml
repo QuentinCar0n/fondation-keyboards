@@ -1,0 +1,23 @@
+name: Build report or measurement
+description: You built or measured a part, a sample or a complete keyboard.
+labels: [build report]
+body:
+  - type: dropdown
+    id: keyboard
+    attributes: {label: Keyboard, options: [Command keyboard, 78-key keyboard]}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: Version, description: "Release or commit that you used", placeholder: "v0.3.0-design"}
+    validations: {required: true}
+  - type: textarea
+    id: built
+    attributes: {label: What you built or measured, description: "Parts, printer, material, factory, changes that you made"}
+    validations: {required: true}
+  - type: textarea
+    id: results
+    attributes: {label: Results, description: "Number of each test in the test plan, the value that you measured, passed or failed"}
+    validations: {required: true}
+  - type: textarea
+    id: photos
+    attributes: {label: Photos, description: "Remove location data first"}

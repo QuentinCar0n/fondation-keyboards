@@ -1,0 +1,60 @@
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  files:
+    name: Links, parts lists, print files, firmware logic
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/check.py
+      - run: c++ -std=c++17 command-keyboard/firmware/tests/essais.cpp -o "$RUNNER_TEMP/essais" && "$RUNNER_TEMP/essais"
+      - run: python3 command-keyboard/firmware/tests/check_pins.py
+      - run: sh keyboard-78/firmware/tests/run.sh
+      - name: Generated 78-key files are up to date
+        run: python3 keyboard-78/firmware/gen.py && git diff --exit-code -- keyboard-78/firmware
+
+  boards:
+    name: KiCad rules
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - name: Electrical rules, board rules, schematic against board
+        run: |
+          docker run --rm --user root -v "$PWD:/repo:ro" kicad/kicad:10.0.8 sh -ec '
+            cp -r /repo /tmp/r && cd /tmp/r
+            for p in command-keyboard/pcb/clavier keyboard-78/pcb/fondation78; do
+              kicad-cli sch erc --severity-error --exit-code-violations -o /tmp/erc.rpt $p.kicad_sch || { cat /tmp/erc.rpt; exit 1; }
+              kicad-cli pcb drc --schematic-parity --severity-error --exit-code-violations -o /tmp/drc.rpt $p.kicad_pcb || { cat /tmp/drc.rpt; exit 1; }
+            done
+            p=command-keyboard/factory/panneau
+            kicad-cli pcb drc --severity-error --exit-code-violations -o /tmp/drc.rpt $p.kicad_pcb || { cat /tmp/drc.rpt; exit 1; }'
+
+  command-firmware:
+    name: Command keyboard firmware
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: arduino/setup-arduino-cli@v2
+      - run: |
+          arduino-cli core update-index
+          arduino-cli core install esp32:esp32@3.3.11
+      - run: >-
+          arduino-cli compile
+          --fqbn esp32:esp32:esp32s3:USBMode=hwcdc,CDCOnBoot=cdc,FlashSize=8M,PartitionScheme=default_8MB,PSRAM=disabled
+          command-keyboard/firmware/clavier_v2

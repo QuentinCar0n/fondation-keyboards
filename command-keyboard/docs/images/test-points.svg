@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 752" width="900" height="752" role="img" aria-labelledby="t d" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Test points of the command keyboard</title>
+<desc id="d">Board seen from the parts side, with the USB connector, the radio module and test points TP1 to TP8.</desc>
+<rect x="0.0" y="0.0" width="900.0" height="752.0" rx="12" fill="#F3F6FA" stroke="none" stroke-width="1"/>
+<text x="20.0" y="34.0" font-size="20" fill="#16233B" text-anchor="start" font-weight="700">Command keyboard: test points</text>
+<text x="20.0" y="56.0" font-size="13" fill="#56637A" text-anchor="start" font-weight="400">Component side, which is the underside of the finished keyboard. Left and right are swapped compared with the keys.</text>
+<text x="20.0" y="74.0" font-size="13" fill="#56637A" text-anchor="start" font-weight="400">The board has no battery connector and no power switch. USB-C is the only supply. Positions from the KiCad file.</text>
+<path d="M41.0 156.0 L41.0 458.4 Q43.4 484.0 69.0 486.4 L830.6 486.4 Q856.2 484.0 858.6 458.4 L858.6 156.0 Q856.2 130.4 830.6 128.0 L69.0 128.0 Q43.4 130.4 41.0 156.0Z" fill="#E3EAF3" stroke="#16233B" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="514.2" cy="380.0" r="5.0" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="475.0" y="340.8" width="78.4" height="78.4" rx="6" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<text x="514.2" y="406.0" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">JK3</text>
+<circle cx="643.0" cy="228.8" r="5.0" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="603.8" y="189.6" width="78.4" height="78.4" rx="6" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<text x="643.0" y="254.8" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">JA2</text>
+<circle cx="827.8" cy="158.8" r="9.0" fill="#F3F6FA" stroke="#16233B" stroke-width="1"/>
+<circle cx="514.2" cy="228.8" r="5.0" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="475.0" y="189.6" width="78.4" height="78.4" rx="6" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<text x="514.2" y="254.8" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">JA3</text>
+<circle cx="643.0" cy="380.0" r="5.0" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="603.8" y="340.8" width="78.4" height="78.4" rx="6" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<text x="643.0" y="406.0" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">JK2</text>
+<circle cx="127.8" cy="380.0" r="5.0" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="88.6" y="340.8" width="78.4" height="78.4" rx="6" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<text x="127.8" y="406.0" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">JK6</text>
+<circle cx="71.8" cy="455.6" r="9.0" fill="#F3F6FA" stroke="#16233B" stroke-width="1"/>
+<circle cx="771.8" cy="228.8" r="5.0" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="732.6" y="189.6" width="78.4" height="78.4" rx="6" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<text x="771.8" y="254.8" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">JA1</text>
+<circle cx="827.8" cy="455.6" r="9.0" fill="#F3F6FA" stroke="#16233B" stroke-width="1"/>
+<circle cx="385.4" cy="380.0" r="5.0" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="346.2" y="340.8" width="78.4" height="78.4" rx="6" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<text x="385.4" y="406.0" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">JK4</text>
+<circle cx="771.8" cy="380.0" r="5.0" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="732.6" y="340.8" width="78.4" height="78.4" rx="6" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<text x="771.8" y="406.0" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">JK1</text>
+<circle cx="71.8" cy="158.8" r="9.0" fill="#F3F6FA" stroke="#16233B" stroke-width="1"/>
+<circle cx="449.8" cy="158.8" r="9.0" fill="#F3F6FA" stroke="#16233B" stroke-width="1"/>
+<circle cx="385.4" cy="228.8" r="5.0" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="346.2" y="189.6" width="78.4" height="78.4" rx="6" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<text x="385.4" y="254.8" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">JA4</text>
+<circle cx="256.6" cy="380.0" r="5.0" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="217.4" y="340.8" width="78.4" height="78.4" rx="6" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<text x="256.6" y="406.0" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">JK5</text>
+<circle cx="449.8" cy="455.6" r="9.0" fill="#F3F6FA" stroke="#16233B" stroke-width="1"/>
+<rect x="206.2" y="94.1" width="100.8" height="142.8" rx="3" fill="#C9D4E1" stroke="#56637A" stroke-width="1"/>
+<text x="256.6" y="169.5" font-size="11.5" fill="#16233B" text-anchor="middle" font-weight="400">U1 radio module</text>
+<rect x="551.2" y="124.4" width="50.4" height="40.9" rx="3" fill="#C9D4E1" stroke="#56637A" stroke-width="1"/>
+<text x="576.4" y="148.8" font-size="11" fill="#16233B" text-anchor="middle" font-weight="400">J1 USB-C</text>
+<rect x="574.7" y="245.6" width="11.2" height="11.2" rx="3" fill="#C9D4E1" stroke="#56637A" stroke-width="1"/>
+<text x="568.3" y="255.2" font-size="11" fill="#16233B" text-anchor="end" font-weight="400">U3</text>
+<rect x="333.3" y="256.5" width="15.7" height="16.2" rx="3" fill="#C9D4E1" stroke="#56637A" stroke-width="1"/>
+<text x="329.2" y="268.6" font-size="11" fill="#16233B" text-anchor="end" font-weight="400">U4</text>
+<rect x="90.8" y="193.8" width="73.9" height="70.0" rx="3" fill="none" stroke="#56637A" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="127.8" y="232.8" font-size="11" fill="#16233B" text-anchor="middle" font-weight="400">ENC1 behind</text>
+<path d="M128.4 147.0L118.0 104.0" fill="none" stroke="#56637A" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="128.4" cy="147.0" r="5.5" fill="#F2C14E" stroke="#56637A" stroke-width="1.6"/>
+<rect x="99.9" y="94.0" width="36.2" height="20.0" rx="5" fill="#FFFFFF" stroke="#56637A" stroke-width="1.3"/>
+<text x="118.0" y="108.3" font-size="12" fill="#56637A" text-anchor="middle" font-weight="700">TP8</text>
+<path d="M144.0 147.0L176.0 104.0" fill="none" stroke="#B3261E" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="144.0" cy="147.0" r="5.5" fill="#F2C14E" stroke="#B3261E" stroke-width="1.6"/>
+<rect x="157.9" y="94.0" width="36.2" height="20.0" rx="5" fill="#FFFFFF" stroke="#B3261E" stroke-width="1.3"/>
+<text x="176.0" y="108.3" font-size="12" fill="#B3261E" text-anchor="middle" font-weight="700">TP7</text>
+<path d="M328.8 144.8L380.0 104.0" fill="none" stroke="#1B7A3D" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="328.8" cy="144.8" r="5.5" fill="#F2C14E" stroke="#1B7A3D" stroke-width="1.6"/>
+<rect x="361.9" y="94.0" width="36.2" height="20.0" rx="5" fill="#FFFFFF" stroke="#1B7A3D" stroke-width="1.3"/>
+<text x="380.0" y="108.3" font-size="12" fill="#1B7A3D" text-anchor="middle" font-weight="700">TP1</text>
+<path d="M328.8 160.5L400.0 160.5" fill="none" stroke="#56637A" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="328.8" cy="160.5" r="5.5" fill="#F2C14E" stroke="#56637A" stroke-width="1.6"/>
+<rect x="381.9" y="150.5" width="36.2" height="20.0" rx="5" fill="#FFFFFF" stroke="#56637A" stroke-width="1.3"/>
+<text x="400.0" y="164.8" font-size="12" fill="#56637A" text-anchor="middle" font-weight="700">TP2</text>
+<path d="M328.8 176.2L400.0 185.2" fill="none" stroke="#56637A" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="328.8" cy="176.2" r="5.5" fill="#F2C14E" stroke="#56637A" stroke-width="1.6"/>
+<rect x="381.9" y="175.2" width="36.2" height="20.0" rx="5" fill="#FFFFFF" stroke="#56637A" stroke-width="1.3"/>
+<text x="400.0" y="189.5" font-size="12" fill="#56637A" text-anchor="middle" font-weight="700">TP3</text>
+<path d="M328.8 191.8L400.0 209.8" fill="none" stroke="#56637A" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="328.8" cy="191.8" r="5.5" fill="#F2C14E" stroke="#56637A" stroke-width="1.6"/>
+<rect x="381.9" y="199.8" width="36.2" height="20.0" rx="5" fill="#FFFFFF" stroke="#56637A" stroke-width="1.3"/>
+<text x="400.0" y="214.1" font-size="12" fill="#56637A" text-anchor="middle" font-weight="700">TP4</text>
+<path d="M365.8 279.2L400.0 310.0" fill="none" stroke="#A65300" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="365.8" cy="279.2" r="5.5" fill="#F2C14E" stroke="#A65300" stroke-width="1.6"/>
+<rect x="381.9" y="300.0" width="36.2" height="20.0" rx="5" fill="#FFFFFF" stroke="#A65300" stroke-width="1.3"/>
+<text x="400.0" y="314.3" font-size="12" fill="#A65300" text-anchor="middle" font-weight="700">TP5</text>
+<path d="M603.2 273.6L640.0 273.6" fill="none" stroke="#B3261E" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="603.2" cy="273.6" r="5.5" fill="#F2C14E" stroke="#B3261E" stroke-width="1.6"/>
+<rect x="621.9" y="263.6" width="36.2" height="20.0" rx="5" fill="#FFFFFF" stroke="#B3261E" stroke-width="1.3"/>
+<text x="640.0" y="277.9" font-size="12" fill="#B3261E" text-anchor="middle" font-weight="700">TP6</text>
+<text x="20.0" y="520.4" font-size="14" fill="#16233B" text-anchor="start" font-weight="700">What each point is</text>
+<text x="26.0" y="544.4" font-size="12.5" fill="#56637A" text-anchor="start" font-weight="700">Point</text>
+<text x="110.0" y="544.4" font-size="12.5" fill="#56637A" text-anchor="start" font-weight="700">On the board</text>
+<text x="210.0" y="544.4" font-size="12.5" fill="#56637A" text-anchor="start" font-weight="700">Net</text>
+<text x="300.0" y="544.4" font-size="12.5" fill="#56637A" text-anchor="start" font-weight="700">Use</text>
+<rect x="14.0" y="551.4" width="872.0" height="22.0" rx="4" fill="#E9EFF6" stroke="none" stroke-width="1"/>
+<text x="26.0" y="566.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="700">TP1</text>
+<text x="110.0" y="566.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">GND</text>
+<text x="210.0" y="566.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">GND</text>
+<text x="300.0" y="566.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">Black lead of the meter for all measurements</text>
+<text x="26.0" y="588.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="700">TP6</text>
+<text x="110.0" y="588.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">5V</text>
+<text x="210.0" y="588.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">VBUS</text>
+<text x="300.0" y="588.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">Supply from USB. Measure this first: about 5 V</text>
+<rect x="14.0" y="595.4" width="872.0" height="22.0" rx="4" fill="#E9EFF6" stroke="none" stroke-width="1"/>
+<text x="26.0" y="610.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="700">TP7</text>
+<text x="110.0" y="610.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">3V2</text>
+<text x="210.0" y="610.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">+3V2</text>
+<text x="300.0" y="610.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">Output of regulator U3. It must read 3.07 to 3.27 V</text>
+<text x="26.0" y="632.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="700">TP5</text>
+<text x="110.0" y="632.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">LED</text>
+<text x="210.0" y="632.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">LED_5V</text>
+<text x="300.0" y="632.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">Data for the lights after U4. This is a signal, not a supply</text>
+<rect x="14.0" y="639.4" width="872.0" height="22.0" rx="4" fill="#E9EFF6" stroke="none" stroke-width="1"/>
+<text x="26.0" y="654.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="700">TP8</text>
+<text x="110.0" y="654.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">EN</text>
+<text x="210.0" y="654.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">EN</text>
+<text x="300.0" y="654.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">Module enable. Short to TP1 for a moment to restart the module</text>
+<text x="26.0" y="676.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="700">TP4</text>
+<text x="110.0" y="676.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">BOOT</text>
+<text x="210.0" y="676.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">MCU_A4</text>
+<text x="300.0" y="676.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">Also the Agent 4 key. Held to TP1 at start: update mode</text>
+<rect x="14.0" y="683.4" width="872.0" height="22.0" rx="4" fill="#E9EFF6" stroke="none" stroke-width="1"/>
+<text x="26.0" y="698.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="700">TP2, TP3</text>
+<text x="110.0" y="698.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">TX, RX</text>
+<text x="210.0" y="698.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">TXD, RXD</text>
+<text x="300.0" y="698.4" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">Serial port of the module, 3.2 V level</text>
+<text x="20.0" y="726.4" font-size="13" fill="#B3261E" text-anchor="start" font-weight="600">Before the first power-up: no short between TP6 and TP1, between TP7 and TP1, or between TP6 and TP7. Not tested on hardware.</text>
+</svg>

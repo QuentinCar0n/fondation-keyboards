@@ -1,4 +1,4 @@
-// Logique du clavier, sans matériel : se teste sur le Mac (../essais/essais.cpp).
+// Logique du clavier, sans matériel : se teste sur un ordinateur (../tests/essais.cpp).
 #pragma once
 #include <stdint.h>
 #include <string.h>
@@ -7,7 +7,7 @@ enum Touche : uint8_t { K1, K2, K3, K4, K5, K6, AG1, AG2, AG3, AG4, CLIC, NB_TOU
 enum Etat : uint8_t { ETEINT = 0, EN_COURS = 1, ATTEND = 2, TERMINE = 3, ARRETE = 4 };
 
 constexpr uint8_t MODIFS = 0x01 | 0x02 | 0x04;                    // Ctrl, Maj, Option à gauche
-// F13, F16 à F20, puis 1 à 4, puis Fin. Mêmes touches que INTERFACE.md.
+// F13, F16 à F20, puis 1 à 4, puis Fin. Voir ../../docs/firmware.md.
 constexpr uint8_t CODES[NB_TOUCHES] = {0x68, 0x6B, 0x6C, 0x6D, 0x6E, 0x6F, 0x1E, 0x1F, 0x20, 0x21, 0x4D};
 
 // Un appui franc donne un seul ordre, même long. Réarmé après 15 ms de repos.

@@ -1,12 +1,12 @@
 // Clavier Fondation v2, ESP32-S3-WROOM-1-N8R2. Commandes en Bluetooth, USB-C pour l'alimentation et la mise à jour.
-// Compiler : voir ../LISEZMOI.md
+// Compiler : voir ../../docs/firmware.md
 #include <BLEDevice.h>
 #include <BLEHIDDevice.h>
 #include <host/ble_store.h>
 #include <host/ble_gap.h>
 #include "noyau.h"
 
-// Broches : tirées de carte/conception.py, vérifiées par ../essais/broches.py
+// Broches : comparées à la carte KiCad par ../tests/check_pins.py
 constexpr uint8_t BROCHE[NB_TOUCHES] = {14, 13, 12, 11, 10, 18, 21, 47, 48, 0, 17};
 constexpr uint8_t ROT_A = 16, ROT_B = 15, LED = 38;
 

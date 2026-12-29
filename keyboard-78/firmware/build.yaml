@@ -1,4 +1,4 @@
-# For the ZMK user config build workflow. Nothing was pushed.
+# For the ZMK user config build workflow. It needs this folder as the root of its own repository: see ../docs/firmware.md
 include:
   - board: fondation78
     snippet: studio-rpc-usb-uart

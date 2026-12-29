@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1192" width="900" height="1192" role="img" aria-labelledby="t d" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Test points of the 78-key keyboard</title>
+<desc id="d">Board seen from above, then an enlarged view of the right strip with USB, battery connector, power switch and test points TP1 to TP7.</desc>
+<rect x="0.0" y="0.0" width="900.0" height="1192.0" rx="12" fill="#F3F6FA" stroke="none" stroke-width="1"/>
+<text x="20.0" y="34.0" font-size="20" fill="#16233B" text-anchor="start" font-weight="700">78-key keyboard: test points</text>
+<text x="20.0" y="56.0" font-size="13" fill="#56637A" text-anchor="start" font-weight="400">Board seen from the parts side, which is the key side. Positions from the KiCad file. The strip cover must be off.</text>
+<path d="M32.6 99.0 Q33.3 91.3 41.0 90.6 L819.8 90.6 L819.8 79.1 L850.6 79.1 L850.6 90.6 L853.8 90.6 Q861.5 91.3 862.2 99.0 L862.2 173.2 L809.6 173.2 L809.6 293.6 L862.2 293.6 L862.2 405.0 Q861.5 412.7 853.8 413.4 L41.0 413.4 Q33.3 412.7 32.6 405.0 L32.6 99.0Z" fill="#E3EAF3" stroke="#16233B" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="148.4" y="367.2" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="495.2" y="100.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="388.5" y="207.1" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="415.1" y="153.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="521.8" y="153.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="741.9" y="260.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="495.2" y="207.1" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="188.5" y="260.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="668.5" y="260.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="441.8" y="207.1" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="335.1" y="207.1" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="255.1" y="153.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="575.2" y="153.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="441.8" y="100.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="215.1" y="313.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="481.8" y="313.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="388.5" y="100.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="615.2" y="260.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="561.8" y="260.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="308.5" y="153.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="655.2" y="367.2" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="708.5" y="100.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="748.5" y="153.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="175.1" y="100.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="75.1" y="313.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="95.1" y="153.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="681.8" y="153.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="628.5" y="153.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="121.8" y="100.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="761.9" y="367.2" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="121.8" y="207.1" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="761.9" y="207.1" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="468.5" y="153.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="41.8" y="153.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="208.5" y="367.2" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="95.1" y="367.2" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="655.2" y="207.1" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="815.2" y="367.2" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="548.5" y="100.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="175.1" y="207.1" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="375.1" y="313.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="281.4" y="367.2" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<text x="300.3" y="389.4" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">spare</text>
+<rect x="595.2" y="367.2" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="535.2" y="313.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="601.8" y="207.1" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="268.5" y="313.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="161.8" y="313.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="295.1" y="260.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="201.8" y="153.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="601.8" y="100.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="508.5" y="260.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="401.8" y="260.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="228.5" y="207.1" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="335.1" y="100.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="281.8" y="207.1" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="701.9" y="313.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="588.5" y="313.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="761.9" y="100.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="41.8" y="367.2" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="281.8" y="100.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="241.8" y="260.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="321.8" y="313.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="428.5" y="313.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="135.1" y="260.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="548.5" y="207.1" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="228.5" y="100.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="361.8" y="153.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="641.8" y="313.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="55.1" y="100.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="655.2" y="100.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="55.1" y="207.1" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="761.9" y="313.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="522.2" y="367.2" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<text x="541.1" y="389.4" font-size="11" fill="#56637A" text-anchor="middle" font-weight="400">spare</text>
+<rect x="61.8" y="260.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="708.5" y="367.2" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="148.4" y="153.8" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="348.5" y="260.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="401.8" y="367.2" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="708.5" y="207.1" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="455.2" y="260.5" width="37.8" height="36.4" rx="3" fill="none" stroke="#B4C0CF" stroke-width="1"/>
+<rect x="802.9" y="72.4" width="66.1" height="266.0" rx="6" fill="none" stroke="#1769AA" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="454.0" y="434.2" font-size="12.5" fill="#1769AA" text-anchor="middle" font-weight="600">Dashed frame: the strip, enlarged below</text>
+<clipPath id="c"><rect x="78.9" y="431.6" width="308.9" height="533.3"/></clipPath><g clip-path="url(#c)">
+<path d="M-3549.8 557.0 Q-3546.4 520.8 -3510.2 517.4 L161.4 517.4 L161.4 463.3 L306.6 463.3 L306.6 517.4 L321.8 517.4 Q358.0 520.8 361.4 557.0 L361.4 906.8 L113.2 906.8 L113.2 1474.4 L361.4 1474.4 L361.4 1999.8 Q358.0 2036.0 321.8 2039.4 L-3510.2 2039.4 Q-3546.4 2036.0 -3549.8 1999.8 L-3549.8 557.0Z" fill="#E3EAF3" stroke="#16233B" stroke-width="1.6" stroke-linejoin="round"/>
+</g>
+<rect x="175.0" y="452.7" width="118.0" height="96.4" rx="3" fill="#C9D4E1" stroke="#56637A" stroke-width="1"/>
+<text x="234.0" y="504.9" font-size="12" fill="#16233B" text-anchor="middle" font-weight="400">J1 USB-C</text>
+<rect x="150.8" y="698.9" width="204.6" height="138.6" rx="3" fill="#C9D4E1" stroke="#56637A" stroke-width="1"/>
+<text x="253.1" y="772.2" font-size="12" fill="#16233B" text-anchor="middle" font-weight="400">U1 radio module</text>
+<rect x="120.5" y="584.7" width="38.3" height="37.0" rx="3" fill="#C9D4E1" stroke="#56637A" stroke-width="1"/>
+<text x="139.6" y="607.2" font-size="11.5" fill="#16233B" text-anchor="middle" font-weight="400">U3</text>
+<rect x="175.2" y="650.1" width="18.5" height="27.7" rx="3" fill="#C9D4E1" stroke="#56637A" stroke-width="1"/>
+<text x="184.5" y="667.9" font-size="11" fill="#16233B" text-anchor="middle" font-weight="400">F1</text>
+<rect x="171.3" y="854.0" width="66.0" height="44.9" rx="3" fill="#C9D4E1" stroke="#56637A" stroke-width="1"/>
+<text x="204.3" y="890.4" font-size="11" fill="#16233B" text-anchor="middle" font-weight="400">J2 battery</text>
+<rect x="245.9" y="859.9" width="55.4" height="33.0" rx="3" fill="#C9D4E1" stroke="#56637A" stroke-width="1"/>
+<text x="273.6" y="880.4" font-size="11" fill="#16233B" text-anchor="middle" font-weight="400">SW2 reset</text>
+<path d="M199.0 861.3L66.0 813.1" fill="none" stroke="#B3261E" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="199.0" cy="861.3" r="5.5" fill="#F2C14E" stroke="#B3261E" stroke-width="1.6"/>
+<rect x="22.0" y="803.1" width="88.0" height="20.0" rx="5" fill="#FFFFFF" stroke="#B3261E" stroke-width="1.3"/>
+<text x="66.0" y="817.4" font-size="12" fill="#B3261E" text-anchor="middle" font-weight="700">J2 pad 1 +</text>
+<circle cx="209.6" cy="861.3" r="5.0" fill="#F2C14E" stroke="#1B7A3D" stroke-width="1.6"/>
+<text x="237.3" y="943.8" font-size="12" fill="#56637A" text-anchor="middle" font-weight="400">battery notch, cell goes here</text>
+<path d="M337.6 584.7L440.0 571.5" fill="none" stroke="#56637A" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="337.6" cy="584.7" r="5.5" fill="#F2C14E" stroke="#56637A" stroke-width="1.6"/>
+<rect x="421.9" y="561.5" width="36.2" height="20.0" rx="5" fill="#FFFFFF" stroke="#56637A" stroke-width="1.3"/>
+<text x="440.0" y="575.8" font-size="12" fill="#56637A" text-anchor="middle" font-weight="700">TP2</text>
+<path d="M308.6 584.7L232.0 563.6" fill="none" stroke="#56637A" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="308.6" cy="584.7" r="5.5" fill="#F2C14E" stroke="#56637A" stroke-width="1.6"/>
+<rect x="213.9" y="553.6" width="36.2" height="20.0" rx="5" fill="#FFFFFF" stroke="#56637A" stroke-width="1.3"/>
+<text x="232.0" y="567.9" font-size="12" fill="#56637A" text-anchor="middle" font-weight="700">TP1</text>
+<path d="M337.6 619.0L440.0 608.5" fill="none" stroke="#B3261E" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="337.6" cy="619.0" r="5.5" fill="#F2C14E" stroke="#B3261E" stroke-width="1.6"/>
+<rect x="407.1" y="598.5" width="65.8" height="20.0" rx="5" fill="#FFFFFF" stroke="#B3261E" stroke-width="1.3"/>
+<text x="440.0" y="612.8" font-size="12" fill="#B3261E" text-anchor="middle" font-weight="700">TP4 VDD</text>
+<path d="M308.6 619.0L232.0 628.3" fill="none" stroke="#56637A" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="308.6" cy="619.0" r="5.5" fill="#F2C14E" stroke="#56637A" stroke-width="1.6"/>
+<rect x="213.9" y="618.3" width="36.2" height="20.0" rx="5" fill="#FFFFFF" stroke="#56637A" stroke-width="1.3"/>
+<text x="232.0" y="632.6" font-size="12" fill="#56637A" text-anchor="middle" font-weight="700">TP3</text>
+<path d="M308.6 653.4L440.0 666.6" fill="none" stroke="#1B7A3D" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="308.6" cy="653.4" r="5.5" fill="#F2C14E" stroke="#1B7A3D" stroke-width="1.6"/>
+<rect x="407.1" y="656.6" width="65.8" height="20.0" rx="5" fill="#FFFFFF" stroke="#1B7A3D" stroke-width="1.3"/>
+<text x="440.0" y="670.9" font-size="12" fill="#1B7A3D" text-anchor="middle" font-weight="700">TP5 GND</text>
+<path d="M117.2 885.7L56.0 859.3" fill="none" stroke="#B3261E" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="117.2" cy="885.7" r="5.5" fill="#F2C14E" stroke="#B3261E" stroke-width="1.6"/>
+<rect x="30.5" y="849.3" width="51.0" height="20.0" rx="5" fill="#FFFFFF" stroke="#B3261E" stroke-width="1.3"/>
+<text x="56.0" y="863.6" font-size="12" fill="#B3261E" text-anchor="middle" font-weight="700">TP6 +</text>
+<path d="M150.2 885.7L56.0 909.4" fill="none" stroke="#1B7A3D" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="150.2" cy="885.7" r="5.5" fill="#F2C14E" stroke="#1B7A3D" stroke-width="1.6"/>
+<rect x="30.5" y="899.4" width="51.0" height="20.0" rx="5" fill="#FFFFFF" stroke="#1B7A3D" stroke-width="1.3"/>
+<text x="56.0" y="913.7" font-size="12" fill="#1B7A3D" text-anchor="middle" font-weight="700">TP7 -</text>
+<rect x="526.0" y="484.0" width="350.0" height="270.0" rx="8" fill="#FFFFFF" stroke="#B4C0CF" stroke-width="1"/>
+<text x="540.0" y="506.0" font-size="13" fill="#16233B" text-anchor="start" font-weight="700">Power switch SW1, further down the strip</text>
+<path d="M570.0000000000003 534.0H813.0000000000002V722.9999999999999H570.0000000000003" fill="#E3EAF3" stroke="#16233B" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="751.5" y="578.2" width="51.0" height="103.5" rx="3" fill="#C9D4E1" stroke="#56637A" stroke-width="1"/>
+<text x="777.0" y="634.0" font-size="11.5" fill="#16233B" text-anchor="middle" font-weight="400">SW1</text>
+<circle cx="743.6" cy="663.8" r="5.0" fill="#F2C14E" stroke="#1769AA" stroke-width="1.5"/>
+<text x="733.6" y="667.8" font-size="11.5" fill="#16233B" text-anchor="end" font-weight="400">pad 1: VDDH</text>
+<circle cx="743.6" cy="618.8" r="5.0" fill="#F2C14E" stroke="#1769AA" stroke-width="1.5"/>
+<text x="733.6" y="622.8" font-size="11.5" fill="#16233B" text-anchor="end" font-weight="400">pad 2: VBAT</text>
+<circle cx="743.6" cy="596.3" r="5.0" fill="#F2C14E" stroke="#1769AA" stroke-width="1.5"/>
+<text x="733.6" y="600.3" font-size="11.5" fill="#16233B" text-anchor="end" font-weight="400">pad 3: not used</text>
+<text x="729.0" y="558.0" font-size="11" fill="#56637A" text-anchor="end" font-weight="400">OFF: lever to the back</text>
+<text x="729.0" y="709.5" font-size="11" fill="#56637A" text-anchor="end" font-weight="400">ON: lever towards the user</text>
+<text x="540.0" y="742.0" font-size="12" fill="#A65300" text-anchor="start" font-weight="600">As marked on the board. Not tested: check with a meter.</text>
+<text x="20.0" y="1004.0" font-size="14" fill="#16233B" text-anchor="start" font-weight="700">What each point is</text>
+<text x="26.0" y="1026.0" font-size="12.5" fill="#56637A" text-anchor="start" font-weight="700">Point</text>
+<text x="130.0" y="1026.0" font-size="12.5" fill="#56637A" text-anchor="start" font-weight="700">On the board</text>
+<text x="220.0" y="1026.0" font-size="12.5" fill="#56637A" text-anchor="start" font-weight="700">Net</text>
+<text x="400.0" y="1026.0" font-size="12.5" fill="#56637A" text-anchor="start" font-weight="700">Use</text>
+<rect x="14.0" y="1032.0" width="872.0" height="21.0" rx="4" fill="#E9EFF6" stroke="none" stroke-width="1"/>
+<text x="26.0" y="1047.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="700">TP5</text>
+<text x="130.0" y="1047.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">G</text>
+<text x="220.0" y="1047.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">GND</text>
+<text x="400.0" y="1047.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">Black lead of the meter for all measurements</text>
+<text x="26.0" y="1068.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="700">TP4</text>
+<text x="130.0" y="1068.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">V</text>
+<text x="220.0" y="1068.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">+3V3</text>
+<text x="400.0" y="1068.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">VDD: about 1.8 V blank, 3.3 V after the first start of the firmware</text>
+<rect x="14.0" y="1074.0" width="872.0" height="21.0" rx="4" fill="#E9EFF6" stroke="none" stroke-width="1"/>
+<text x="26.0" y="1089.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="700">TP6, TP7</text>
+<text x="130.0" y="1089.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">+ (TP6)</text>
+<text x="220.0" y="1089.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">VBAT, GND</text>
+<text x="400.0" y="1089.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">TP6 battery plus, TP7 battery minus. First load: 3.7 V supply, 100 mA limit</text>
+<text x="26.0" y="1110.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="700">TP1, TP2, TP3</text>
+<text x="130.0" y="1110.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">D, C, R</text>
+<text x="220.0" y="1110.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">SWDIO, SWDCLK, NRESET</text>
+<text x="400.0" y="1110.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">Programming probe, with TP4 as reference voltage and TP5 as ground</text>
+<rect x="14.0" y="1116.0" width="872.0" height="21.0" rx="4" fill="#E9EFF6" stroke="none" stroke-width="1"/>
+<text x="26.0" y="1131.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="700">F1, both pads</text>
+<text x="130.0" y="1131.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400"></text>
+<text x="220.0" y="1131.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">VBUS, VBUS_F</text>
+<text x="400.0" y="1131.0" font-size="12.5" fill="#16233B" text-anchor="start" font-weight="400">USB supply before and after the fuse: about 5 V</text>
+<text x="20.0" y="1158.0" font-size="13" fill="#B3261E" text-anchor="start" font-weight="600">Before the first power-up: no short between TP4 and TP5, TP6 and TP7, or F1 and TP5. Connect no battery yet.</text>
+<text x="20.0" y="1178.0" font-size="13" fill="#56637A" text-anchor="start" font-weight="400">Connector J2: pad 1 is battery plus, pad 2 is minus. Battery makers do not agree on wire order: check with a meter.</text>
+</svg>

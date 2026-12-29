@@ -5,3 +5,9 @@ __pycache__/
 fp-info-cache
 *.lck
 out/
+firmware-build/
+/essais
+*.rpt
+*-gerbers.zip
+settings-reset.uf2
+my-source/
