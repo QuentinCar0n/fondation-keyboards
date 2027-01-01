@@ -37,3 +37,5 @@ A compiled firmware must ship with the notices of these projects. This repositor
 ## Credits
 
 The ideas that inspired both keyboards are credited in the [README](README.md#inspiration). No file, drawing or picture from those products is used here. Datasheets are linked, not copied.
+
+No patent or design-right clearance has been done. Do your own checks before making these keyboards for sale.

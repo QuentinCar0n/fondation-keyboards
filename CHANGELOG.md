@@ -2,6 +2,11 @@
 
 Versions end in `-design` as long as no unit has been built.
 
+## Unreleased
+
+- The main README is now a presentation: what the keyboards do, what is inside and how they were made
+- Five new animations, with the scripts that make them in `scripts/pictures`
+
 ## v0.3.0-design, 2026-12-29
 
 Documentation release. The boards, factory files, print files and the behaviour of both firmwares are the same as in v0.2.0-design.
